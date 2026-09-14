@@ -67,6 +67,10 @@ description: Final pre-deployment gate checking five dimensions — technical co
 
 ## 输出：GO / NO-GO 报告
 
+**双态判定**（实测教训）：区分「本地 GO」（代码与配置就绪）与「公网 GO」（可公开访问）。
+大量场景是前者就绪、后者还差部署资产（favicon/域名/GSC）——分开判定避免
+「GO 了却忘了其实还没上线」或「因为没部署而反复重跑全量检查」。
+
 ```markdown
 # Ship Check：<项目> <日期/版本>
 ## 五维结果：技术 ✅ · SEO ✅ · 分析 ⚠️ · 合规 ✅ · 商务 ❌
@@ -74,7 +78,7 @@ description: Final pre-deployment gate checking five dimensions — technical co
   1. 隐私政策页 404 → 阻断，路径 /privacy 未创建
 ## 建议项（可带病发布，记录跟进）：
   1. apple-touch-icon 缺失
-## 判定：NO-GO → 修复 1 后重跑维度四
+## 判定：本地 GO / 公网 NO-GO（差部署资产清单）→ 补齐后只重跑相关项
 ```
 
 ## 与其他 skill 的衔接
