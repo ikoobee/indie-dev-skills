@@ -15,19 +15,28 @@
 - [每周例程（30-60 分钟）](#每周例程)
 - [速查表：我想做 X 用什么](#速查表)
 
-## 总览图
+## 总览图（v2.1：演化模型）
 
 ```
-想法 ──/idea-validation──→ GO ──/open-core-strategy──→ 选定模式
-                                                    ├─ 引流型（开源）─┐
-                                                    └─ 变现型（商业）─┤
-  设计 /scope-cutter /ui-ux-design (+oss-readme | +pricing-design /landing-page)
-  开发 /mvp-scaffold /tdd-workflow (+payments-setup)
+想法 ──/idea-validation──→ GO ──/open-core-strategy──→ 选定模式并声明
+                                                    ├─ 引流型（开源）─┐          ┌─────────────┐
+                                                    └─ 变现型（商业）─┤──五阶段──→│ 混合型（演化）│
+  设计 /scope-cutter /ui-ux-design (+oss-readme | +pricing-design /landing-page)  └─────────────┘
+  开发 /mvp-scaffold（声明 mode+cost-cap）/tdd-workflow (+payments-setup)
   测试 /pre-release-qa /dep-audit
   上线 /ship-check → /oss-launch | /product-launch
   运营 /oss-community /growth-analytics /feedback-loop /solo-ops
-        ↓ 受众沉淀 ←──/open-core-strategy 转化──→ 收入
+        ↓ 留存信号 + ≥3 付费意向（/growth-analytics 判定）
+        ↓
+  【演化：纯开源 → 混合】/open-core-strategy 成本阶梯
+     L0 数字内容交付（默认，≈0 成本）→ L1 在线 key → L2 双仓保密 → L3 离线租约
+     每档升位都由收入/压力证据触发，月固定成本全程 ≤ $10
 ```
+
+**模式声明约定**：每个项目 CLAUDE.md 顶部声明 `mode: oss | commercial | hybrid`
+与 `cost-cap: $10/mo`（mvp-scaffold 第 4 步落章）。所有 skill 读此声明走对应分支，
+不再各自推断；模式可以演化（oss → hybrid），演化动作由 `/open-core-strategy` 的
+阶梯 runbook 承载，**改声明需同步更新战略一页纸**。
 
 ## 阶段〇：想法验证（1-2 周）
 

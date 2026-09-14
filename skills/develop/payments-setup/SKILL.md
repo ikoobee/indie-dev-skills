@@ -85,5 +85,8 @@ description: Selects the right payment provider via a decision tree (Merchant of
 
 ## 与其他 skill 的衔接
 
+- **卖数字内容/license key**（独立开发者默认路线，近零成本）→ 优先读
+  `references/license-keys.md`：MoR 原生数字交付与在线 validate 骨架、Polar
+  终身额度坑、丢 key/退款流程；ed25519 离线租约仅桌面/高客单场景（进阶附录）
 - 定价档位来自 `/pricing-design`；沙箱全生命周期测试见 `/pre-release-qa`
 - 上线终检（含支付维）由 `/ship-check` 把关

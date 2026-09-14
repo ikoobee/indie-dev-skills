@@ -71,6 +71,9 @@ src/
 
 ## 第 4 步：开工检查
 
+- [ ] **模式声明**：项目 CLAUDE.md 顶部写 `mode: oss | commercial | hybrid` 与
+      `cost-cap: $10/mo`（模板见 indie-dev-skills `templates/`；hybrid 的工程实现
+      指向 `/open-core-strategy` 的成本阶梯，**默认 L0，不预建变现基建**）
 - [ ] `npm run dev` 本地跑通
 - [ ] 测试命令跑通（1 个示例测试）
 - [ ] `.env.example` 与 README 三行启动法齐全

@@ -1,6 +1,6 @@
 ---
 name: open-core-strategy
-description: Designs the bridge between free open-source adoption and commercial revenue — monetization model selection (open-core, hosted cloud, sponsorware, templates, dual licensing), paywall placement, license choice, and the OSS-to-paid funnel. Use when deciding how to monetize an open-source project, converting audience to revenue, choosing project licenses for future commercialization, or mentions "开源变现", "open core", "商业化", "付费墙", "双许可", "赞助", "怎么赚钱". (开源商业化/变现模式/漏斗衔接/License策略)
+description: Designs the bridge between free open-source adoption and commercial revenue — monetization model selection (open-core, hosted cloud, sponsorware, templates, dual licensing), the L0-L3 cost ladder for engineering it (content delivery by default, license keys, private pro repo only when needed), paywall placement, license choice, and the OSS-to-paid funnel. Use when deciding how to monetize an open-source project, converting audience to revenue, choosing project licenses for future commercialization, or mentions "开源变现", "open core", "商业化", "付费墙", "收费功能", "双许可", "赞助", "怎么赚钱". (开源商业化/变现模式/成本阶梯/漏斗衔接/License策略)
 ---
 
 # 开源→商业衔接战略（open-core-strategy）
@@ -37,7 +37,22 @@ description: Designs the bridge between free open-source adoption and commercial
      → ⑥ 赞助（GitHub Sponsors/爱发电）+ 付费支持
 ```
 
-## 第 2 步：付费墙位置设计（open-core 核心技艺）
+## 第 2 步：工程实现——变现成本阶梯（宪法：L0 起步，按证据升档）
+
+模式选型回答「卖什么」，阶梯回答「用什么工程形态卖」。读
+`references/monetization-ladder.md`（四档完整实施细节），速查：
+
+| 档 | 形态 | 开发成本 | 升档触发 |
+|---|---|---|---|
+| **L0 数字内容交付（默认）** | MoR 卖内容商品，原生交付，站点零改动 | ≈0 | 盗版扩散且实际影响收入 |
+| L1 在线 key 解锁 | License API validate 解锁功能，~50 行 | 极低 | 需解锁功能/被破解且心疼 |
+| L2 双仓保密 | `X`+`X-pro` 私有仓，加密包→R2 | 中 | 保密成刚需（B 端/高客单） |
+| L3 离线租约 | ed25519 时限租约 | 高 | 桌面/强离线/客单 >¥100 |
+
+**纪律**：不为想象中的盗版预建基建（「¥9.9 卖便利不卖保密」）；
+先证据后基建——付费意向 ≥3 独立来源 + waitlist 冒烟通过，才动 L0。
+
+## 第 3 步：付费墙位置设计（open-core 核心技艺）
 
 **永远免费（开源侧）**：核心功能、个人/小团队规模、社区支持
 **收费（商业侧）**，按优先级排：
@@ -52,7 +67,7 @@ description: Designs the bridge between free open-source adoption and commercial
 
 检验标准：**免费版用户越成功 → 越自然撞上收费点**（规模/合规/省心），而不是被人为掐脖子。
 
-## 第 3 步：License 选择（立项即决定）
+## 第 4 步：License 选择（立项即决定）
 
 | License | 适用 | 商业影响 |
 |---|---|---|
@@ -63,7 +78,7 @@ description: Designs the bridge between free open-source adoption and commercial
 
 配套：CLA/贡献协议（保证双许可可行性——贡献授权给你）；仓库根 `LICENSE` + 商业版询价入口。
 
-## 第 4 步：漏斗衔接检查（季度自检）
+## 第 5 步：漏斗衔接检查（季度自检）
 
 ```
 开源流量 → 商业转化的管道通不通？
@@ -75,17 +90,19 @@ description: Designs the bridge between free open-source adoption and commercial
 ```
 
 **节奏建议**：先纯开源积累 3-6 个月受众与信任，再亮商业层——顺序反了社区会觉得被钓鱼。
-发布时同步亮出路线（「核心永远开源，云版/企业特性收费」），透明比事后解释便宜一百倍。
+商业层从 **L0 内容交付**起步（见第 2 步阶梯），按升档触发条件逐级演进。
+发布时同步亮出路线（「核心永远开源，付费的是内容/省心/规模」），透明比事后解释便宜一百倍。
 
-## 第 5 步：输出战略一页纸
+## 第 6 步：输出战略一页纸
 
 ```markdown
 # 商业化战略：<项目>
 模式：<选型 + 理由一句话>
+工程档位：L<0-3>（<形态>；升档条件：<客观触发>）
 免费侧：核心 + 个人规模 + 社区支持
 付费侧：<收费点清单> · 定价档位（→ /pricing-design）
 License：<选择> · CLA <是/否>
 受众→付费漏斗：曝光(_) → 采用(_) → 活跃(_) → 云版试用(_) → 付费(_)
 当前阶段：纯开源积累期 / 商业层预热 / 正式商业化的第 _ 季度
-红线：核心价值永不收费 · 社区承诺透明
+红线：核心价值永不收费 · 社区承诺透明 · 月固定成本 ≤ $10
 ```

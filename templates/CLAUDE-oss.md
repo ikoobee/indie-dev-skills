@@ -6,7 +6,8 @@
 ## 项目
 
 <项目名>：<一句话价值主张（帮谁解决什么）>
-模式：开源引流型（变现衔接见 `/open-core-strategy`）
+mode: oss（若日后加收费功能，经 `/open-core-strategy` 阶梯演化并改此处为 hybrid）
+cost-cap: $10/mo（宪法：默认全免费层，收入覆盖前不加基建）
 
 ## 结构
 

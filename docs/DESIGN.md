@@ -165,7 +165,28 @@ Claude Code 内置了 `code-review`、`security-review`、`simplify` 等，本�
 **原则**：本仓库 = 可开源发布的通用体系；D:\Workspace = 个人生产环境（含身份、项目治理、安全红线）。
 两者可并存：本仓库按级安装到 `~/.claude/skills`，workspace 级 skill 继续留在项目目录。
 
-## 8. 附录 B：主要调研依据
+## 8. 附录 A2：v2.1 修订记录（2026-09-15，成本宪法驱动）
+
+**新增宪法**（用户追加，最高优先级）：最小化开发/维护成本，避免「能开发但前期
+运营困难」，可少量花钱买省事。四条落地：默认全免费层 / 月固定成本上限 ≈$10 /
+先证据后基建 / 能外包给 MoR 的绝不自建。
+
+**修改清单**：
+1. `open-core-strategy`：新增第 2 步「工程实现——变现成本阶梯」（L0 内容交付默认
+   → L1 在线 key → L2 双仓保密 → L3 离线租约）+ 新 reference `monetization-ladder.md`；
+   战略一页纸加「工程档位」与成本红线
+2. `payments-setup`：新 reference `license-keys.md`（MoR 原生数字交付 + 在线 validate
+   骨架 + Polar 终身额度坑 + ed25519 离线租约进阶附录）
+3. `mvp-scaffold`：开工检查加「模式声明」——项目 CLAUDE.md 写 `mode:` + `cost-cap:`
+4. `solo-ops`：成本月审并入四条成本原则
+5. `WORKFLOW.md`：双漏斗 → 演化模型（oss→hybrid 阶梯路径）+ 模式声明约定
+6. `templates/`：两模板加 `mode:`/`cost-cap:` 行
+
+**被推翻方案留痕**：v2.0 曾设计「混合项目一步到位：双仓+AES 加密包+R2+CI+ed25519
+三层租约」。推翻原因：为 ¥9.9 商品预建重基建违反成本宪法；浏览器 B2C 用不到离线
+验证。业界依据：solo dev 主流「按需分仓」，Plausible/Cal.com 的重结构是规模化产物。
+
+## 9. 附录 B：主要调研依据
 
 - Claude Code Skills 官方规范：code.claude.com/docs/en/skills；anthropics/skills 仓库（skill-creator 惯例）
 - OSS 增长：RZLT《Open Source Marketing》、GitHub SEO 实践、PH/HN 发布 playbook

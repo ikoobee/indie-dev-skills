@@ -51,6 +51,12 @@ description: Lightweight one-person operations — uptime monitoring, error tria
 
 ## 每月成本审查（15 分钟）
 
+**成本四原则**（宪法，审查时先对照）：
+1. 默认全免费层（CF Pages/GSC/Sentry 免费层/UptimeRobot/Resend 免费档）
+2. 月固定成本上限 ≈ $10——收入覆盖前不加新基础设施；上限内可花钱买省事
+3. 先证据后基建：付费验证（预售/≥3 独立付费意向）之前不建变现基建
+4. 能外包给 MoR 的绝不自建（税务/发票/交付/许可证验证）
+
 - [ ] 云账单逐项过：本月 vs 上月，涨幅 >20% 的项查原因
 - [ ] 免费层纪律：免费够用的不升付费（Vercel/Supabase/CF 免费层是独立开发者的红利）
 - [ ] 闲置资源清剿：忘记关的测试库/僵尸域名/超额日志留存
