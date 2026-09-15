@@ -1,6 +1,6 @@
 ﻿# indie-dev-skills 安装脚本
 # 用法：
-#   .\install.ps1                # 安装全部 20 个
+#   .\install.ps1                # 安装全部 21 个
 #   .\install.ps1 -Level p0      # 只装 P0（第 1 周推荐）
 #   .\install.ps1 -Level p1      # 装 P0+P1
 #   .\install.ps1 -Category core,launch   # 只装指定类目
