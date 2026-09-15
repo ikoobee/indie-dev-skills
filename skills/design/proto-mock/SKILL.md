@@ -17,7 +17,15 @@ description: Generates single-file interactive HTML prototypes (clickable mockup
 2. **单文件 HTML + 零依赖**。全部内联（CSS/JS），浏览器直接打开，可发文件可发链接——无构建、无安装、无框架。
 3. **假数据真交互**。数据全部 mock（写死在 JS 对象里），交互必须真实可操作（点击、切换、跳转、成功态）。用户点不动的原型不如截图。
 4. **30 分钟原则**。生成 + 调整 ≤ 30 分钟；超时 = 原型范围太大，回 `/scope-cutter` 裁剪后再来。
-5. **一次性产物**。原型代码**不进生产**——验证完即扔（或归档到 `docs/prototypes/`）。防止「原型慢慢改成产品」的屎山；真开发走 `/mvp-scaffold` 从头起工程。
+5. **一次性产物**。原型代码**不进生产**——验证完即扔或留在固定原型目录归档。防止「原型慢慢改成产品」的屎山；真开发走 `/mvp-scaffold` 从头起工程。
+6. **固定输出位，禁止散落**。原型文件只允许出现在下表两处之一，绝不在项目根/桌面/随手目录创建：
+
+| 场景 | 固定位置 | 说明 |
+|---|---|---|
+| 已有项目 | `<项目根>/docs/prototypes/` | 随项目 git 管理，可被审查与复看 |
+| 想法阶段（尚无项目） | `<工作区根>/prototypes/`（如 `d:\dev\prototypes\`） | 工作区级暂存；想法立项后随迁入项目目录或删除 |
+
+命名一律 `YYYY-MM-DD-<主题>.html`（日期前缀天然按时间排序，强化丢弃心态）。
 
 ## 工作流
 
@@ -30,9 +38,9 @@ description: Generates single-file interactive HTML prototypes (clickable mockup
 
 超过 3 屏的部分标记「不在本次原型范围」。
 
-### 第 2 步：搭骨架
+### 第 2 步：搭骨架（写入固定原型目录）
 
-单文件结构模板：
+先确定落位（见原则 6 的位置表），目录不存在则创建，然后生成单文件：
 
 ```html
 <!doctype html>
@@ -86,6 +94,7 @@ description: Generates single-file interactive HTML prototypes (clickable mockup
 - ❌ 接真数据/真 API——mock 到位即可，接了就成开发了
 - ❌ 在原型上调字体圆角——视觉问题留给 `/ui-ux-design`
 - ❌ 原型直接改成生产代码——推倒重来更快更干净
+- ❌ 在固定目录之外创建原型文件（项目根/桌面/下载目录）——散落的原型没人能找到，也无人敢删
 
 ## 与其他 skill 的衔接
 
