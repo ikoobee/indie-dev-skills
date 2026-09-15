@@ -56,6 +56,8 @@ npx your-tool init
 ## License · Roadmap · Sponsors/支持
 ````
 
+> 完整规范自检表：章节必备矩阵（按库/CLI/Web 分型，License 必须最后一节）、截图是否需要的判定、赞赏双体系 → `references/section-spec.md`
+
 ## 第 3 步：内容红线
 
 - ❌ 首屏放长篇「为什么我做这个」的故事（挪到底部或博客）
@@ -68,7 +70,7 @@ npx your-tool init
 
 - `CONTRIBUTING.md`、issue 模板 → `/oss-community`
 - docs 站（可选）：GitHub Pages/Astro，**教程型内容会被 Google 索引**，是长尾流量入口；初起步用 `/docs` 目录+索引页即可
-- `FUNDING.yml`：赞助入口（GitHub Sponsors）
+- `FUNDING.yml`：赞助入口（GitHub Sponsors）；中文受众加微信/支付宝双码——位置与克制原则见 `references/section-spec.md`
 
 ## 输入/输出示例
 
