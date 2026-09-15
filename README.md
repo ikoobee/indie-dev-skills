@@ -1,7 +1,7 @@
 # indie-dev-skills
 
 > 独立开发者的 Claude Code Skills 全生命周期体系 —— **开源项目引流 + 商业项目变现**，
-> 覆盖 设计 → 开发 → 测试 → 上线 → 运营 五个阶段，20 个开箱即用的 skill。
+> 覆盖 设计 → 开发 → 测试 → 上线 → 运营 五个阶段，21 个开箱即用的 skill。
 
 **为什么存在**：独立开发者一个人扮演产品、设计、开发、测试、运维、市场、客服全部角色。
 这套 skills 把每个角色里「最不该靠临场发挥」的部分固化成流程——对抗功能蔓延、发布翻车、上线即失联三大失败模式。
@@ -51,6 +51,7 @@ git clone <本仓库> && cd indie-dev-skills
 | design | `landing-page` | 痛点→方案→CTA + waitlist 冒烟一体化 | P1 |
 | launch | `oss-readme` | README 即着陆页 + GitHub SEO | P1 |
 | design | `ui-ux-design` | 设计令牌/字体比例/防 AI 模板脸/状态六态 | P2 |
+| design | `proto-mock` | 单文件交互原型：验证想法/流程，30 分钟丢弃式 | P2 |
 | design | `pricing-design` | 订阅/买断/混合选型 + ≤3 档定价页 | P2 |
 | develop | `payments-setup` | 支付渠道选型决策树 + 5 渠道集成方案 | P2 |
 | test | `dep-audit` | 依赖安全 + License 合规 + 必要性 | P2 |
