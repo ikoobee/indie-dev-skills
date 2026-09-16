@@ -25,6 +25,7 @@ description: Engineers the README as a conversion-optimized landing page for ope
   - ✗ `A cool tool` → ✅ `Calculate optimal container loading plans — cut shipping costs 15% (CLI + Web)`
 - **topics**：5-10 个，混合大类（`cli`、`tool`）与精确词（`container-loading`、`logistics`）
 - **About 栏**：填 website（docs/官网）+ releases，它是仓库页唯一的出站链接位
+- **建仓粘贴包**：立项/建仓时 AI **主动**生成「仓库名候选 + 中英 description + topics」供网页建仓粘贴，一处生成四处同步（GitHub/README/package.json/PROJECTS.md）→ `references/description-kit.md`
 
 ## 第 2 步：README 结构模板
 

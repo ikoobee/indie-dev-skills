@@ -74,6 +74,7 @@ src/
 - [ ] **模式声明**：项目 CLAUDE.md 顶部写 `mode: oss | commercial | hybrid` 与
       `cost-cap: $10/mo`（模板见 indie-dev-skills `templates/`；hybrid 的工程实现
       指向 `/open-core-strategy` 的成本阶梯，**默认 L0，不预建变现基建**）
+- [ ] **描述三件套已生成**：建仓粘贴包（仓库名候选 + 中英 description + topics）已产出，供 GitHub 网页建仓时粘贴；README/package.json 已写入 canonical 版（公式与模板 → `/oss-readme` 的 `references/description-kit.md`）
 - [ ] `npm run dev` 本地跑通
 - [ ] 测试命令跑通（1 个示例测试）
 - [ ] `.env.example` 与 README 三行启动法齐全

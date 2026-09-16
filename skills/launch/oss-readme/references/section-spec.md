@@ -96,7 +96,7 @@ README 之外的配套文件，全勾满拿**社区标准徽章**（仓库搜索
 ## 命名与多语言硬规则（standard-readme）
 
 - 文件名大写 `README.md`；多语言时 **`README.md` 留给英文**，中文版 `README.zh-CN.md`（BCP 47 标签），两版顶部互链
-- 短描述 ≤120 字符，且与 GitHub description、`package.json` 的 description **三处一致**（GitHub SEO 权重来源）
+- 短描述 ≤120 字符，且与 GitHub description、`package.json` 的 description **三处一致**（GitHub SEO 权重来源）——生成公式与建仓粘贴包见 `description-kit.md`
 - **不得有断链**——发布前点一遍所有锚点与外链（可 CI 化：lychee 链接检查 action）
 
 ## 常见分歧裁决
