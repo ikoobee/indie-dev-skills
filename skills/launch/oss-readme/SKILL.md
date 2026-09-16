@@ -65,6 +65,7 @@ npx your-tool init
 - ❌ Quickstart 前置任何非必需配置（账号/密钥能免则免）
 - ✅ 截图/GIF 用真实界面，不用概念图
 - ✅ 差异表诚实，不贬低竞品
+- ❌ 仓库出现战略文档、内部交接、收入数据、凭据等商业/敏感内容——README、docs、git 历史都算，六类禁放清单与自检命令 → `references/sanitization.md`
 
 ## 第 4 步：配套文件
 

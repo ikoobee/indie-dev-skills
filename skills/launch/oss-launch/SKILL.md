@@ -20,6 +20,7 @@ description: Executes the multi-channel open-source launch sequence — Show HN,
 ## 前置检查（缺一不发布）
 
 - [ ] `/oss-readme` 完成：首屏一句话价值 + GIF + 2 分钟 quickstart
+- [ ] **脱敏通过**：战略/交接/凭据等商业内容不在仓内**也不在 git 历史**（清单与自检命令 → `/oss-readme` 的 `references/sanitization.md`）
 - [ ] LICENSE 存在；repo 公开；description/topics 填好
 - [ ] 有一个可演示的活入口（demo 站/在线 playground/GIF）
 - [ ] 基础 issue 模板在（来的流量会变 issue）

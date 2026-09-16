@@ -2,6 +2,7 @@
 
 > 业界四源合成：Standard Readme 规范（RichardLitt，最正式的分节 spec）/ Make a README（Visuals·Support·Roadmap·Project status 补充）/ GitHub 社区标准清单（Insights → Community）/ 中文开源圈赞赏惯例。
 > 用法：按 SKILL.md 主流程搭好转化结构后，用本表做**完整性自检**——「必备」缺失 = 门面不合格，发布前必须补。
+> 「写什么」看本表；「什么绝不能写/不能进仓」（战略文档等商业内容）看 `sanitization.md`。
 
 ## 目录
 
@@ -107,6 +108,7 @@ README 之外的配套文件，全勾满拿**社区标准徽章**（仓库搜索
 | 目录/About 栏的 website 填什么 | 有在线 demo/docs 站必填——它是仓库页唯一出站链接位 |
 | standard-readme 合规徽章 | 不加（面向 spec 推广，对访客无信息量；徽章额度留给 CI/license） |
 | 停更了怎么办 | 顶部加 Project status 声明（makeareadme），比删库或装死都体面 |
+| 庆祝数据（star 里程碑）能放吗 | 可以（「1k star，谢谢」是社交证明）；**收入/MRR/成本数字不放**——脱敏边界见 `sanitization.md` |
 
 ---
 

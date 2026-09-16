@@ -48,6 +48,7 @@ description: Final pre-deployment gate checking five dimensions — technical co
 
 ### 维度四：合规（商业项目加严）
 
+- [ ] 开源项目加严：仓内与 git 历史无战略文档/内部文档/收入数据/凭据等商业内容（六类禁放清单 + 自检命令 → `/oss-readme` 的 `references/sanitization.md`）
 - [ ] 退款政策页 + 定价页与结账页一致
 - [ ] 国内服务：ICP 备案号放页脚（域名在大陆机房必须）
 - [ ] 用户数据：PIPL/GDPR 基线——明示收集项、可导出、可删除
