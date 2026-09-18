@@ -82,7 +82,15 @@ description: Final pre-deployment gate checking five dimensions — technical co
 ## 判定：本地 GO / 公网 NO-GO（差部署资产清单）→ 补齐后只重跑相关项
 ```
 
+## 发版执行（GO 之后）
+
+GO 只回答「能不能发」；怎么切版本见 `references/release-mechanics.md`：
+版本三处一致（包元数据 = CHANGELOG = tag）→ CHANGELOG 轮转 → tag + GitHub Release
+→ registry 发布（先看不可撤销性表）→ 回滚走阶梯（未传播删 tag 重打 / 已传播补 patch）。
+商业仓加严：发版前 `gh repo view --json visibility` 验证私有；客户 changelog 安全修复只写「修复安全问题」。
+
 ## 与其他 skill 的衔接
 
 - 上游：`/pre-release-qa`（行为）→ 本 skill（配置）→ 下游：`/oss-launch` / `/product-launch`
+- 发版机械步骤（GO 之后）→ `references/release-mechanics.md`
 - 安全维可加跑内置 `/security-review`

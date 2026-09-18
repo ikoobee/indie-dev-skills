@@ -31,6 +31,7 @@ description: Runs the commercial product launch sequence — beta soft launch, p
 
 **发布前夜**：
 - [ ] `/ship-check` 五维全绿（尤其支付真实订单已验证）
+- [ ] 版本三处一致 + tag/CHANGELOG 就绪（→ `/ship-check` 的 release-mechanics）
 - [ ] `/pre-release-qa` 全量通过，回滚方案演练
 - [ ] 素材齐：发布文案（PH/HN/社媒三版）、截图、早鸟价生效时间确认
 - [ ] 告警上线：uptime + 错误率 + webhook 失败告警（对接 `/solo-ops`）

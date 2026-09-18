@@ -63,6 +63,7 @@ changelog 条目结构：
 - 上传大文件时进度条不再假装卡住（摩擦类）
 ```
 
+- **安全修复措辞红线**：客户可见的 changelog 只写「修复安全问题」，**不写漏洞细节**（防被用于定位攻击面 → `/ship-check` release-mechanics）
 - **逐个通知提出者**：邮件/站内信「你 3 月提的批量导出上线了」——这是转化率最高的一封邮件
 - 工具自动化：Feedback 类工具多自带「shipped 通知」；手动维护则用反馈库标签触发
 - changelog 固定 URL（`/changelog`）+ 订阅入口；release notes 同步 GitHub Releases

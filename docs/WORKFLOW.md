@@ -136,6 +136,7 @@
 | 界面太丑 | `/ui-ux-design` |
 | 怎么收钱 | `/pricing-design` → `/payments-setup` |
 | 要上线了 | `/pre-release-qa` → `/dep-audit` → `/ship-check` |
+| 发版/打 tag/registry 发布 | `/ship-check`（GO 后走 release-mechanics） |
 | 开源没人看 | `/oss-readme` → `/oss-launch` |
 | 产品要发布 | `/product-launch` |
 | star 涨但没转化 | `/open-core-strategy` |
