@@ -52,6 +52,9 @@ description: Designs the bridge between free open-source adoption and commercial
 **纪律**：不为想象中的盗版预建基建（「¥9.9 卖便利不卖保密」）；
 先证据后基建——付费意向 ≥3 独立来源 + waitlist 冒烟通过，才动 L0。
 
+> 阶梯回答「**何时**建 pro 仓」；建仓时「**怎么派生**」——A 依赖引用 / B 复制分叉 /
+> GPL 阻断、上游同步纪律、外部贡献者授权边界 → `references/derivation-modes.md`。
+
 ## 第 3 步：付费墙位置设计（open-core 核心技艺）
 
 **永远免费（开源侧）**：核心功能、个人/小团队规模、社区支持
