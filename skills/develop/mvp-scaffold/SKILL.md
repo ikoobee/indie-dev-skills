@@ -47,12 +47,15 @@ description: Picks the right scaffold for an MVP via a decision tree (static sit
 
 ## 第 2 步：生成骨架（以全栈路线为例）
 
+> 开工守卫：目标目录已存在同名项目 → **停下来问用户，严禁覆盖**。
+
 1. `create-next-app`（TS + App Router + Tailwind）或等价脚手架
 2. Supabase 项目 + `supabase/config.ts` 客户端封装；`.env.example` 写全所有变量
 3. 认证中间件 + 受保护路由示例页（可跑通的样板）
 4. Vitest + Testing Library 就位，一个示例测试证明管线通
 5. `README.md`：`本地跑起来` 三行命令以内
 6. git init + 首次提交；`.gitignore` 覆盖 `.env*`
+7. `.github/workflows/ci.yml`（lint + test 最简流水线）——**commercial 同样必须有**：私有仓没人看见挂掉，没 CI 风险更大；留意 Actions 免费分钟配额
 7. 目录约定（保持浅层）：
 
 ```
@@ -75,6 +78,7 @@ src/
       `cost-cap: $10/mo`（模板见 indie-dev-skills `templates/`；hybrid 的工程实现
       指向 `/open-core-strategy` 的成本阶梯，**默认 L0，不预建变现基建**）
 - [ ] **描述三件套已生成**：建仓粘贴包（仓库名候选 + 中英 description + topics）已产出，供 GitHub 网页建仓时粘贴；README/package.json 已写入 canonical 版（公式与模板 → `/oss-readme` 的 `references/description-kit.md`）
+- [ ] License 按模式处置：oss → 生成 `LICENSE` 全文（默认 MIT）；commercial → **不放 LICENSE 文件**，README 注明 `Proprietary — All rights reserved`
 - [ ] `npm run dev` 本地跑通
 - [ ] 测试命令跑通（1 个示例测试）
 - [ ] `.env.example` 与 README 三行启动法齐全

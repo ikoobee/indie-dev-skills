@@ -24,9 +24,18 @@ description: Audits project dependencies for security vulnerabilities, license c
 ```bash
 npm audit --production          # Node 系
 pnpm audit --prod
-# 或跨语言统一走 OSV：
-# https://osv.dev/ 提交锁文件批量扫描
 ```
+
+多生态命令表（按项目语言取用）：
+
+| 生态 | 命令 |
+|---|---|
+| Node | `npm audit --production` / `pnpm audit --prod` |
+| Python | `pip-audit` |
+| Go | `govulncheck ./...` |
+| Rust | `cargo audit` |
+| Java | `mvn org.owasp:dependency-check-maven:check`（慢，按需） |
+| 跨语言 | 统一走 OSV：https://osv.dev/ 提交锁文件批量扫描 |
 
 - 逐条处理：**有 fix 的立刻修**（`npm audit fix`，破坏性升级先跑测试）
 - 无 fix 的：评估可达性（漏洞代码路径是否被触发）→ 记录豁免理由 + 复查日期
@@ -40,6 +49,7 @@ pnpm audit --prod
 |---|---|---|
 | MIT / Apache-2.0 / BSD | ✅ | 保留版权声明即可 |
 | LGPL | ⚠️ | 动态链接可，静态合并受限 |
+| EPL / EUPL | ⚠️ | 弱传染：文件级隔离/显式兼容清单，**逐案评估**（勿一刀切禁入，也勿默认放行） |
 | GPL / AGPL | ❌（闭源场景） | 传染：衍生作品须开源 |
 | CC-BY-NC / SSPL 等 | ❌ | 商用禁止或极受限 |
 | 无 LICENSE 文件 | ❌ | 默认保留所有权利，不可用 |
@@ -49,6 +59,8 @@ npx license-checker --summary   # 汇总全部依赖 license
 ```
 
 - 商业项目：任何 GPL/AGPL/无证依赖入代码 → 阻断，找 MIT 等价替代
+- License 查不到（UNKNOWN）→ 按**不可用**处理，绝不默认放行；商业项目查清前不进构建
+- 替代升级序：先找 MIT/Apache 等价 → 再评估购买商业授权（Qt 型双许可）→ 隔离方案（进程/网络边界）最后
 - 开源项目：注意自己未来商业化意图（见 `/open-core-strategy`，AGPL+双授权是策略选项）
 
 ### 第 3 步：必要性审计（减法）

@@ -23,6 +23,7 @@ description: Builds and runs the open-source community layer — CONTRIBUTING gu
 .github/
 ├── CONTRIBUTING.md        # 怎么提 issue/PR、开发环境、行为预期
 ├── CODE_OF_CONDUCT.md     # 行为准则（模板即可，但必须有）
+├── SECURITY.md            # 支持版本表 + 私密报告渠道（优先 GitHub private security reporting）
 ├── ISSUE_TEMPLATE/
 │   ├── bug_report.md      # 复现步骤/环境/期望实际
 │   └── feature_request.md # 场景优先：遇到什么问题，而非要什么功能
@@ -30,6 +31,7 @@ description: Builds and runs the open-source community layer — CONTRIBUTING gu
 ```
 
 CONTRIBUTING 写作要点：**短**（一屏内）+ 命令可复制 + 「不确定就直接开 issue 问」的低门槛邀请。
+两条硬规则：① **必须含 "inbound = outbound" 授权声明**（贡献按现有 license 授权给你——为未来商业化/再许可保留灵活性，细节见 `/open-core-strategy` derivation-modes）；② 环境/测试命令**从项目真实 README/Makefile/package.json scripts 提取，禁止编造**——贡献者跑不通第一条命令就不会有第二条。
 
 ## issue 分诊流程（每周 2-3 次，每次 20 分钟）
 
