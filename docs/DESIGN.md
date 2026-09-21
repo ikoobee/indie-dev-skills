@@ -197,7 +197,9 @@ Claude Code 内置了 `code-review`、`security-review`、`simplify` 等，本�
 1. `open-core-strategy/references/derivation-modes.md`——派生模式轴（A 依赖引用 /
    B 复制分叉 / C 一般否决）、GPL 阻断、CODE_SOURCES.md、外部贡献者再许可陷阱、
    上游同步纪律、feature-matrix 先于代码、-pro/-cloud 命名。补齐阶梯之外的
-   「怎么派生」维度（classroom-seating ↔ seating-pro 即 B 型实例）。
+   「怎么派生」维度（classroom-seating ↔ seating-pro 即 A 型实例）。
+
+> 注：本补丁与项目迁移同会话执行（2026-09-21）。
 2. `ship-check/references/release-mechanics.md`——发版机械步骤：版本三处一致、
    CHANGELOG 轮转、tag/gh release、registry 不可撤销性表、回滚阶梯、商业仓加严
    （可见性验证/客户 changelog 措辞/RELEASE.md 升级回滚两段/每客户可吊销链接）。
