@@ -54,7 +54,7 @@ description: Picks the right scaffold for an MVP via a decision tree (static sit
 3. 认证中间件 + 受保护路由示例页（可跑通的样板）
 4. Vitest + Testing Library 就位，一个示例测试证明管线通
 5. `README.md`：`本地跑起来` 三行命令以内
-6. git init + 首次提交；`.gitignore` 覆盖 `.env*`
+6. git init + 首次提交；`.gitignore` 覆盖 `.env*` + 非必要本地文件（`CLAUDE.md`、`HANDOFF.md`、`tools/`、`google*.html`——只留本地，不入版本库）
 7. `.github/workflows/ci.yml`（lint + test 最简流水线）——**commercial 同样必须有**：私有仓没人看见挂掉，没 CI 风险更大；留意 Actions 免费分钟配额
 7. 目录约定（保持浅层）：
 
