@@ -61,7 +61,7 @@ CONTRIBUTING 写作要点：**短**（一屏内）+ 命令可复制 + 「不确�
 
 ## 贡献者认可（低成本高回报）
 
-- README 的 Contributors 墒区（自动生成：`all-contributors` bot）
+- README 的 Contributors 墙区（自动生成：`all-contributors` bot）
 - Release notes 按贡献者署名（`git log --format='%an'` 汇总）
 - 年度/里程碑感谢帖（X/博客），点名感谢活跃贡献者
 

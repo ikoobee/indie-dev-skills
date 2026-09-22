@@ -23,7 +23,7 @@ description: Generates single-file interactive HTML prototypes (clickable mockup
 | 场景 | 固定位置 | 说明 |
 |---|---|---|
 | 已有项目 | `<项目根>/docs/prototypes/` | 随项目 git 管理，可被审查与复看 |
-| 想法阶段（尚无项目） | `<工作区根>/prototypes/`（如 `d:\dev\prototypes\`） | 工作区级暂存；想法立项后随迁入项目目录或删除 |
+| 想法阶段（尚无项目） | `<工作区根>/prototypes/` | 工作区级暂存；想法立项后随迁入项目目录或删除 |
 
 命名一律 `YYYY-MM-DD-<主题>.html`（日期前缀天然按时间排序，强化丢弃心态）。
 
@@ -85,7 +85,7 @@ description: Generates single-file interactive HTML prototypes (clickable mockup
 
 **输入**：「验证一个想法：把待办按『今天必须/今天应该/今天可以』分三档，做个原型看看这个交互顺不顺」
 
-**输出**：`prototype.html` 单文件——三列布局 + mock 的 8 条待办 + 拖拽换档（或点击移动）+ 顶部「原型 2026-09-15 · 验证：三档拖拽是否顺手」+ ← → 切换「空状态/正常/满载」三情景。浏览器双击即用。
+**输出**：`<工作区根>/prototypes/2026-09-15-three-tier-todo.html` 单文件——三列布局 + mock 的 8 条待办 + 拖拽换档（或点击移动）+ 顶部「原型 2026-09-15 · 验证：三档拖拽是否顺手」+ ← → 切换「空状态/正常/满载」三情景。浏览器双击即用。
 
 ## 反模式（别做）
 

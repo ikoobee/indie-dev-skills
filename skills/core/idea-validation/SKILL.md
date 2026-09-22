@@ -58,7 +58,7 @@ description: Systematically validates a product idea before any code is written,
 
 ## 判定输出
 
-验证结束后输出结构化报告：
+验证结束后输出结构化报告，**并落盘**（对齐 SCOPE.md / HANDOFF.md 惯例——报告是可回看的快照，不是聊天记录）：
 
 ```markdown
 # 验证报告：<想法名称>
@@ -68,6 +68,13 @@ description: Systematically validates a product idea before any code is written,
 ## 判定：GO / 迭代（改什么再测）/ NO-GO（原因）
 ## 若 GO：建议 MVP 范围 → 转入 /scope-cutter
 ```
+
+**落盘位置**：
+
+| 阶段 | 位置 |
+|---|---|
+| 已立项项目 | 项目根目录 `VALIDATION.md`（付费层启动、定价决策前须回看；后续补做的冒烟数据也更新在此） |
+| 想法阶段（尚无项目） | `<工作区根>/prototypes/<主题>/RESEARCH.md`（调研全文 + 判定结论；立项后随迁） |
 
 ## 与其他 skill 的衔接
 

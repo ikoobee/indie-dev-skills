@@ -72,7 +72,7 @@ description: Selects the right payment provider via a decision tree (Merchant of
 
 ## 第 3 步：上线前（对接 `/pre-release-qa`）
 
-- 测试模式全流程跑通（含 `references/payment-qa` 部分：测试卡/生命周期模拟）
+- 测试模式全流程跑通（测试卡/生命周期模拟 → `/pre-release-qa` 的 `references/payment-qa.md`）
 - webhook 用渠道 CLI 本地转发调试（`stripe listen` / `paddle verify`）
 - 切换生产密钥 → **打一笔真实小额订单再开放**（真实钱测真实链路，完事退款）
 - 收款邮箱、发票抬头、退款政策页就位
