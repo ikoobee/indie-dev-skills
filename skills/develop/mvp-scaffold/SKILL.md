@@ -36,11 +36,22 @@ description: Picks the right scaffold for an MVP via a decision tree (static sit
 │
 ├─ 移动应用
 │    → Flutter（一套代码双端，个人维护成本最低）
+│      纯 iOS 且重原生体验（相册/摄像头/小组件类）→ SwiftUI 单端起步更省
 │      后端按需：Supabase 或轻量 NestJS
+│
+├─ 桌面应用（本地数据/强离线/高客单）
+│    → Tauri（Rust 壳 + Web 前端，体积内存远优于 Electron）
+│      分发：官网安装包 + 更新 feed；应用商店（MS Store/MAS）按需再进
+│      对应 /open-core-strategy 阶梯的 L3 离线租约场景
+│
+├─ 浏览器扩展（轻量工具/流程增强，商店自带分发流量）
+│    → WXT 框架或原生 Manifest V3，Chrome/Edge 同构，Firefox 按需
+│      商店：Chrome Web Store（$5 一次性注册）+ Edge Add-ons；审核约 1-7 天
 │
 └─ AI 应用（调用大模型 API）
      → 在全栈路线上叠加：AI SDK（Vercel）统一多模型
        密钥走服务端代理，永远不下发前端
+       成本控制/prompt 管理/非确定性 QA → references/ai-app.md
 ```
 
 选型冲突时问一句：**「哪条路线让我下周就能给真实用户演示？」**
