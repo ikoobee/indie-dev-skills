@@ -5,7 +5,7 @@
 #   .\install.ps1 -Level p1      # 装 P0+P1
 #   .\install.ps1 -Category core,launch   # 只装指定类目
 #   .\install.ps1 -Uninstall     # 卸载本套全部 skills
-# 卸载按安装清单（~/.claude/skills/.indie-dev-skills.json，安装时自动累积记录），
+# 卸载按安装清单（~/.claude/skills/.indie-dev-skills.txt，安装时自动累积记录），
 # 只删本套装过的目录，不动第三方同名 skill；旧版安装无清单时退回按目录名匹配。
 param(
     [ValidateSet('p0', 'p1', 'p2', 'all')]
@@ -42,11 +42,12 @@ function Get-AllSkillRels {
 if ($Uninstall) {
     if (-not (Test-Path $targetRoot)) { Write-Host "nothing to uninstall ($targetRoot 不存在)"; exit 0 }
     $removed = 0
-    $manifestPath = Join-Path $targetRoot '.indie-dev-skills.json'
+    $manifestPath = Join-Path $targetRoot '.indie-dev-skills.txt'
     if (Test-Path $manifestPath) {
         # 按安装清单卸载：只删本套装过的，不碰第三方同名目录
-        $names = @(Get-Content $manifestPath -Raw | ConvertFrom-Json)
+        $names = @(Get-Content $manifestPath | Where-Object { $_.Trim() })
         foreach ($name in $names) {
+            if (-not $name) { continue }
             $dest = Join-Path $targetRoot $name
             if (Test-Path $dest) {
                 Remove-Item $dest -Recurse -Force
@@ -67,6 +68,8 @@ if ($Uninstall) {
                 $removed++
             }
         }
+        # 清掉可能残留的旧版清单文件（含 v2.2 首版写坏的 .json）
+        Remove-Item (Join-Path $targetRoot '.indie-dev-skills.json') -Force -ErrorAction SilentlyContinue
     }
     Write-Host "`n已卸载 $removed 个 skill。"
     exit 0
@@ -104,10 +107,12 @@ foreach ($rel in (Get-AllSkillRels | Sort-Object)) {
 }
 
 # 安装清单：union 累积记录本套装过哪些，供 -Uninstall 精确卸载
-$manifestPath = Join-Path $targetRoot '.indie-dev-skills.json'
+# 格式：纯文本每行一个 skill 名（不用 JSON——PS 5.1 的 ConvertTo-Json 会把数组包成 {"value":[...]}）
+$manifestPath = Join-Path $targetRoot '.indie-dev-skills.txt'
+Remove-Item (Join-Path $targetRoot '.indie-dev-skills.json') -Force -ErrorAction SilentlyContinue   # 清理 v2.2 首版坏清单
 $existing = @()
-if (Test-Path $manifestPath) { $existing = @(Get-Content $manifestPath -Raw | ConvertFrom-Json) }
-@($existing + $installedNames | Select-Object -Unique) | ConvertTo-Json | Set-Content -Path $manifestPath -Encoding UTF8
+if (Test-Path $manifestPath) { $existing = @(Get-Content $manifestPath | Where-Object { $_.Trim() }) }
+@($existing + $installedNames | Select-Object -Unique) | Set-Content -Path $manifestPath -Encoding UTF8
 
 Write-Host "`n已安装 $installed 个 skill 到 $targetRoot（跳过 $skipped 个）"
 Write-Host "新开会话后输入 /skills 验证；或直接说「继续」读取 HANDOFF.md。"
