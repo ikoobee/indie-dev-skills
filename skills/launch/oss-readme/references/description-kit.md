@@ -42,7 +42,7 @@
 ## 建仓粘贴包：<项目名>
 
 **仓库名**（选一，动宾/名词组合、可搜索）:
-1. resume-lint
+1. resume-reviewer
 2. resume-checker
 
 **GitHub Description（About 栏，英文 canonical）**:

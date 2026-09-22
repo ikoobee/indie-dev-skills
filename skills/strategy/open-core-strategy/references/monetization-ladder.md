@@ -74,7 +74,7 @@ commercial/X-pro/  私有仓：
 ed25519 签名许可证（dataset + signature + expiry），本地公钥验签、30 天续租。
 适合桌面工具（无稳定网络）与高客单（防共享）。工程细节见
 `develop/payments-setup/references/license-keys.md` 进阶附录。
-浏览器 B2C 产品（如 resume-lint）**用不到**，勿预建。
+浏览器 B2C 产品**用不到**，勿预建。
 
 ## 演化触发链
 

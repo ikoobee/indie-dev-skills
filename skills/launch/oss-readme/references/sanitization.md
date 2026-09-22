@@ -1,7 +1,7 @@
 # 开源仓脱敏规范（sanitization）
 
 > 铁律：**战略文档等商业内容永不进公开仓**——不只 README，`docs/`、配置、注释、git 历史全都算。互联网没有删除键：一旦被搜索引擎索引或 fork，删除只是自我安慰。
-> 实战依据：superdaddy 发布前脱敏（2026-09-16）——STRATEGY/HANDOFF/SCOPE 迁私有文档仓、CLAUDE/README 脱敏改写、历史压平为单提交后才推送。
+> 实战教训（某商业项目发布前脱敏复盘）：STRATEGY/HANDOFF/SCOPE 迁私有文档仓、CLAUDE/README 脱敏改写、历史压平为单提交后才推送。
 
 ## 目录
 
@@ -47,7 +47,7 @@
 `git rm` 之后文件仍活在全部历史里——**push 前发现与 push 后泄露是两个严重度**：
 
 **push 前（历史还没出本机）**
-- 首次发布且历史含敏感内容 → 直接压平：`git checkout --orphan release && git add -A && git commit` 重起单提交（superdaddy S1 实战做法）
+- 首次发布且历史含敏感内容 → 直接压平：`git checkout --orphan release && git add -A && git commit` 重起单提交（实战做法）
 - 已有多提交价值 → `git filter-repo`（或 BFG）定向移除文件后再推
 
 **push 后（已泄露）**

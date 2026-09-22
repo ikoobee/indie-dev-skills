@@ -21,7 +21,7 @@
 ```
 Show HN: <它是什么> — <解决什么问题>
 
-✅ Show HN: Loadwise — 计算集装箱最优装载，省 15% 运费
+✅ Show HN: Container Planner — 计算集装箱最优装载，省 15% 运费
 ✅ Show HN: 我用 Rust 重写了 jq，快 40 倍
 ❌ Show HN: 革命性的数据处理工具（形容词=死）
 ❌ Show HN: 免费试用我们的 SaaS 平台（营销腔=死）

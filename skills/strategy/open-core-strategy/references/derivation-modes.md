@@ -1,7 +1,7 @@
 # 派生模式（derivation-modes）
 
 > 阶梯（monetization-ladder.md）回答「**何时**建 pro 仓」；本表回答建仓时「**怎么派生**」——A 依赖引用 / B 复制分叉 / C 单仓双构建，以及 GPL 阻断、上游同步纪律、外部贡献者授权边界。
-> 现成实例：classroom-seating ↔ seating-pro（A 型依赖引用）。
+> 典型形态：核心仓 `<core>` ↔ `<core>-pro`（A 型依赖引用）。
 
 ## 目录
 
@@ -37,10 +37,10 @@
 
 **B 型**：
 ```bash
-git clone git@github.com:ikoobee/<core>.git <core>-pro
+git clone git@github.com:<你的用户名>/<core>.git <core>-pro
 cd <core>-pro
-git remote set-url origin git@github.com:ikoobee/<core>-pro.git   # 推送目标换私有仓
-git remote add upstream git@github.com:ikoobee/<core>.git        # 只读上游
+git remote set-url origin git@github.com:<你的用户名>/<core>-pro.git   # 推送目标换私有仓
+git remote add upstream git@github.com:<你的用户名>/<core>.git        # 只读上游
 ```
 随后在 pro 仓根目录建 `CODE_SOURCES.md`：来源项目 / 许可证 / 复制日期 / 上游 commit / 改动范围。首次推送前过一遍 `/oss-readme` 的 sanitization 清单。
 
