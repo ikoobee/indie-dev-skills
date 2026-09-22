@@ -73,7 +73,14 @@ foreach ($m in [regex]::Matches($readme, '(?i)(\d+)\s*个[^。，\n]{0,12}skill'
     }
 }
 
-# 6) install.ps1 优先级表键必须对应真实目录（增删/改名 skill 后防漂移）
+# 6) SSH URL 必须用占位符：git@github.com: 后面直接跟用户名 = 个人身份入库（发布红线）
+foreach ($f in @(Get-ChildItem $repoRoot -Recurse -Filter *.md | Where-Object { $_.FullName -notmatch '\\.git\\' })) {
+    foreach ($m in [regex]::Matches((Get-Content -LiteralPath $f.FullName -Raw), 'git@github\.com:(?!<)[A-Za-z0-9_-]+')) {
+        $errors += "SSH URL 未用占位符：$($f.FullName.Substring($repoRoot.Length + 1)) → $($m.Value)…（应写 git@github.com:<你的用户名>/…）"
+    }
+}
+
+# 7) install.ps1 优先级表键必须对应真实目录（增删/改名 skill 后防漂移）
 $install = Get-Content (Join-Path $repoRoot 'install.ps1') -Raw
 foreach ($m in [regex]::Matches($install, "'([a-z]+/[a-z0-9-]+)'\s*=\s*\d+")) {
     $rel = $m.Groups[1].Value
