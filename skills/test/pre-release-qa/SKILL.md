@@ -66,6 +66,12 @@ Stripe 系用 **Test Clocks** 加速时间；所有渠道的 webhook 必须验�
 - Lighthouse 跑一次：Performance/SEO/Best Practices ≥ 90，Accessibility 无红色项
 - axe DevTools 扫关键页：对比度、alt、键盘可达
 
+### AI 功能专项（产品含 AI 输出时）
+
+- 断言结构不断言全文：JSON schema 校验 + 关键字段存在/类型
+- 同一输入跑 5 次抽检一致性；降级路径（超时/超限/拒答）有用户可见兜底
+- 工程细则 → `/mvp-scaffold` 的 `references/ai-app.md` 第 4 节
+
 ## 第 5 步：回归清单（历史坑免疫）
 
 - [ ] 环境变量：生产值全部就位（`.env.example` 逐项对照）
