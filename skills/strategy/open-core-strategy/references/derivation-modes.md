@@ -1,7 +1,7 @@
 # 派生模式（derivation-modes）
 
 > 阶梯（monetization-ladder.md）回答「**何时**建 pro 仓」；本表回答建仓时「**怎么派生**」——A 依赖引用 / B 复制分叉 / C 单仓双构建，以及 GPL 阻断、上游同步纪律、外部贡献者授权边界。
-> 来源：Workspace open-core skill 实战规则泛化（classroom-seating ↔ seating-pro 即现成 B 型配对）。
+> 现成实例：classroom-seating ↔ seating-pro（A 型依赖引用）。
 
 ## 目录
 

@@ -1,7 +1,6 @@
 # 发版机制（release-mechanics）
 
 > ship-check 的 GO/NO-GO 只回答「能不能发」；本篇是 GO 之后**怎么切版本**——版本三处一致、CHANGELOG 轮转、tag/Release、registry 不可撤销性、回滚阶梯。
-> 来源：Workspace release skill 实战规则泛化。
 
 ## 目录
 
