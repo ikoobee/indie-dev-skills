@@ -42,7 +42,7 @@ description: Final pre-deployment gate checking five dimensions — technical co
 
 - [ ] 分析就位：Plausible/Umami/GA4（自托管优先考虑 GDPR）
 - [ ] 关键事件埋点：注册/激活/付费（对接 `/growth-analytics` 的指标体系）
-- [ ] **隐私政策 + 服务条款页面上线**（法律必需，非可选）
+- [ ] **隐私政策 + 服务条款页面上线**（法律必需，非可选；最小可用骨架与 PIPL/GDPR 基线 → `references/legal-templates.md`）
 - [ ] cookie 用于追踪时有同意提示（欧盟流量）
 - [ ] 数据处理与声明的用途一致（收集最少化）
 
