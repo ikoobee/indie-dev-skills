@@ -1,6 +1,6 @@
 # 整体方案 —— 独立开发者 Skills 体系设计文档
 
-> indie-dev-skills · v2（全生命周期版）
+> indie-dev-skills · v2.2（全生命周期版）
 > 一套覆盖 **设计 → 开发 → 测试 → 上线 → 运营** 全流程的 Claude Code Agent Skills，
 > 支撑「**开源项目引流 + 商业项目变现**」双漏斗战略。
 
@@ -172,6 +172,30 @@ Claude Code 内置了 `code-review`、`security-review`、`simplify` 等，本�
 **被推翻方案留痕**：v2.0 曾设计「混合项目一步到位：双仓+AES 加密包+R2+CI+ed25519
 三层租约」。推翻原因：为 ¥9.9 商品预建重基建违反成本宪法；浏览器 B2C 用不到离线
 验证。业界依据：solo dev 主流「按需分仓」，Plausible/Cal.com 的重结构是规模化产物。
+
+## 7a. 附录 A2：v2.2 修订记录（2026-09-22，全量审查驱动）
+
+对 21 skill + 全部 references 与文档通读审查后的三批改动。原则不变：**扩展而非新增 skill**。
+
+1. **P0 缺陷批**：payments-setup 的 payment-qa 引用改为跨 skill 标注（文件归 pre-release-qa）；
+   solo-ops 两处 checkbox 缺空格；mvp-scaffold / WORKFLOW 列表重复编号；oss-community 错字；
+   proto-mock 示例对齐自身命名规范并去掉示例中的个人绝对路径；idea-validation 判定报告补
+   落盘规范（已立项 → 项目根 `VALIDATION.md`；想法阶段 → `prototypes/<主题>/RESEARCH.md`）；
+   README/DESIGN 架构图同步为 v2.1 演化模型
+2. **P1 覆盖扩展**：mvp-scaffold 新 reference `ai-app.md`（模型分级/prompt 缓存/批处理/硬预算、
+   密钥代理三件套、prompt 版本化 + 最小 eval、非确定性 QA）+ 决策树补桌面（Tauri，对应阶梯
+   L3 场景）/浏览器扩展（WXT/MV3）/iOS 原生（SwiftUI）三路线；ship-check 新 reference
+   `legal-templates.md`（隐私/条款/退款最小骨架 + PIPL/GDPR 基线 + 措辞红线）；
+   pre-release-qa 加 AI 输出测试专项；release-mechanics 加商店与安装包发布节
+   （CWS 审核窗口/macOS 公证/Windows 签名/签名更新 feed）
+3. **P2 工程化**：`scripts/skill-lint.ps1` + `lint.yml` CI（frontmatter 一致性、引用完整性
+   [本地存在或行内跨 skill 标注]、checkbox 格式、README 数量对账、install 优先级表防漂移）；
+   install.ps1 改 manifest 卸载（`~/.claude/skills/.indie-dev-skills.json` union 累积，
+   卸载只删清单内目录，不再误删第三方同名 skill）
+
+**继续延后**（触发条件未满足，防蔓延）：内容营销例程 / newsletter 运营 / 支持工单流程
+（等真实运营数据回流）；evals 触发精度评测（等公开发布决策）；L2+ 私有仓工程参考
+（等成本阶梯升档触发）。
 
 ## 8. 附录 B：主要调研依据
 
