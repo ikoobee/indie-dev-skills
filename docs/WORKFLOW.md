@@ -75,7 +75,7 @@
 **产出**：QA 报告（GO 判定）+ 干净的依赖
 
 1. `/pre-release-qa`：关键路径人工过 → Playwright E2E（5-8 条）→ 跨端视口
-   → **支付沙箱全生命周期**（7 场景，Test Clocks 加速）
+   → **支付沙箱全生命周期**（7 场景，Test Clocks 加速）；AI 产品加跑 AI 输出专项（第 5 步）
 2. `/dep-audit`：安全漏洞 + License 合规（商业项目 GPL/AGPL = 阻断）+ 未用依赖清理
 3. 回归清单逐项打勾（环境变量/会话过期/权限边界/回滚方案）
 
@@ -130,6 +130,7 @@
 | 场景 | 用什么 |
 |---|---|
 | 有个新想法 | `/idea-validation` |
+| 想快速做个可点击原型验证交互 | `/proto-mock`（≤3 屏，30 分钟丢弃式） |
 | 想开工但功能太多 | `/scope-cutter` |
 | 新项目起骨架 | `/mvp-scaffold` |
 | 写一个功能 | `/tdd-workflow` → 完成后内置 `/code-review` |

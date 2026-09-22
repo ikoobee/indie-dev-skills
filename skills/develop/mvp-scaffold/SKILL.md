@@ -1,6 +1,6 @@
 ---
 name: mvp-scaffold
-description: Picks the right scaffold for an MVP via a decision tree (static site, TS fullstack SaaS, library, or mobile), then generates the project skeleton with tests and env templates configured. Use when starting a new project, choosing a tech stack, or mentions "新项目", "起项目", "脚手架", "技术选型", "初始化项目", "scaffold". (项目脚手架/技术选型/新项目初始化)
+description: Picks the right scaffold for an MVP via a decision tree (static site, TS fullstack SaaS, library, mobile, desktop, browser extension, or AI app), then generates the project skeleton with tests and env templates configured. Use when starting a new project, choosing a tech stack, or mentions "新项目", "起项目", "脚手架", "技术选型", "初始化项目", "scaffold", "桌面应用", "浏览器扩展". (项目脚手架/技术选型/新项目初始化)
 ---
 
 # MVP 脚手架（mvp-scaffold）
