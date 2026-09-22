@@ -16,26 +16,25 @@ git clone <本仓库> && cd indie-dev-skills
 安装到 `~/.claude/skills/`，新开会话即生效（无需重启 Claude Code）。
 想一次装全：`.\install.ps1`；卸载：`.\install.ps1 -Uninstall`。
 
-## 架构：五阶段 × 双漏斗
+## 架构：五阶段 × 演化模型（v2.1）
 
 ```
-                ┌─────────── 想法池 ───────────┐
-                │  /idea-validation 验证淘汰     │
-                └──────────────┬───────────────┘
-                               ↓
-               /open-core-strategy 模式判断与衔接
-                  ↓                          ↓
-          【引流漏斗·开源项目】          【变现漏斗·商业项目】
-   设计  /scope-cutter /ui-ux-design  设计  /scope-cutter /ui-ux-design
-         /oss-readme                        /pricing-design /landing-page
-   开发  /mvp-scaffold /tdd-workflow  开发  /mvp-scaffold /payments-setup
-   测试  /pre-release-qa /dep-audit   测试  /pre-release-qa(含支付沙箱)
-   上线  /ship-check /oss-launch      上线  /ship-check /product-launch
-   运营  /oss-community               运营  /growth-analytics /feedback-loop
-         /growth-analytics                  /solo-ops
-               ↓                                ↑
-               └────── 受众沉淀 ──转化──────────┘
+想法 ──/idea-validation──→ GO ──/open-core-strategy──→ 选定模式并声明
+                                                    ├─ 引流型（开源）─┐          ┌─────────────┐
+                                                    └─ 变现型（商业）─┤──五阶段──→│ 混合型（演化）│
+  设计 /scope-cutter /ui-ux-design (+oss-readme | +pricing-design /landing-page)  └─────────────┘
+  开发 /mvp-scaffold（声明 mode+cost-cap）/tdd-workflow (+payments-setup)
+  测试 /pre-release-qa /dep-audit
+  上线 /ship-check → /oss-launch | /product-launch
+  运营 /oss-community /growth-analytics /feedback-loop /solo-ops
+        ↓ 留存信号 + ≥3 付费意向（/growth-analytics 判定）
+        ↓
+  【演化：纯开源 → 混合】/open-core-strategy 成本阶梯
+     L0 数字内容交付（默认，≈0 成本）→ L1 在线 key → L2 双仓保密 → L3 离线租约
+     每档升位都由收入/压力证据触发，月固定成本全程 ≤ $10
 ```
+
+**模式声明**：每个项目 CLAUDE.md 顶部写 `mode: oss | commercial | hybrid` 与 `cost-cap: $10/mo`，所有 skill 据此走分支。
 
 ## 21 个 Skill
 

@@ -56,7 +56,7 @@
 1. `/scope-cutter`：价值主张 → 关键假设 → 周末测试 → 功能分箱 → `SCOPE.md`
 2. **交互存疑时**：`/proto-mock` 单文件原型（≤3 屏，30 分钟丢弃式）让用户先操作验证
 3. `/ui-ux-design`：定令牌（色/字/距/角），选字体，防模板脸清单
-3. 分叉：
+4. 分叉：
    - **开源**：`/oss-readme` 规划仓库名/description/topics（此刻定，别发布前才想）
    - **商业**：`/pricing-design` 定模式与档位；`/landing-page` 做正式着陆页
 
