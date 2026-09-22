@@ -5,6 +5,8 @@
 #   .\install.ps1 -Level p1      # 装 P0+P1
 #   .\install.ps1 -Category core,launch   # 只装指定类目
 #   .\install.ps1 -Uninstall     # 卸载本套全部 skills
+# 卸载按安装清单（~/.claude/skills/.indie-dev-skills.json，安装时自动累积记录），
+# 只删本套装过的目录，不动第三方同名 skill；旧版安装无清单时退回按目录名匹配。
 param(
     [ValidateSet('p0', 'p1', 'p2', 'all')]
     [string]$Level = 'all',
@@ -40,13 +42,30 @@ function Get-AllSkillRels {
 if ($Uninstall) {
     if (-not (Test-Path $targetRoot)) { Write-Host "nothing to uninstall ($targetRoot 不存在)"; exit 0 }
     $removed = 0
-    foreach ($rel in Get-AllSkillRels) {
-        $name = ($rel -split '/')[1]
-        $dest = Join-Path $targetRoot $name
-        if (Test-Path $dest) {
-            Remove-Item $dest -Recurse -Force
-            Write-Host "  removed  $name"
-            $removed++
+    $manifestPath = Join-Path $targetRoot '.indie-dev-skills.json'
+    if (Test-Path $manifestPath) {
+        # 按安装清单卸载：只删本套装过的，不碰第三方同名目录
+        $names = @(Get-Content $manifestPath -Raw | ConvertFrom-Json)
+        foreach ($name in $names) {
+            $dest = Join-Path $targetRoot $name
+            if (Test-Path $dest) {
+                Remove-Item $dest -Recurse -Force
+                Write-Host "  removed  $name"
+                $removed++
+            }
+        }
+        Remove-Item $manifestPath -Force
+    }
+    else {
+        Write-Host "未找到安装清单（旧版安装？），退回按仓内目录名匹配卸载"
+        foreach ($rel in Get-AllSkillRels) {
+            $name = ($rel -split '/')[1]
+            $dest = Join-Path $targetRoot $name
+            if (Test-Path $dest) {
+                Remove-Item $dest -Recurse -Force
+                Write-Host "  removed  $name"
+                $removed++
+            }
         }
     }
     Write-Host "`n已卸载 $removed 个 skill。"
@@ -68,6 +87,7 @@ New-Item -ItemType Directory -Force -Path $targetRoot | Out-Null
 
 $installed = 0
 $skipped = 0
+$installedNames = @()
 foreach ($rel in (Get-AllSkillRels | Sort-Object)) {
     $cat, $name = $rel -split '/'
     if ($Category.Count -gt 0 -and $Category -notcontains $cat) { $skipped++; continue }
@@ -80,7 +100,14 @@ foreach ($rel in (Get-AllSkillRels | Sort-Object)) {
     Copy-Item -Path $src -Destination $dest -Recurse
     Write-Host ("  installed {0,-22} [P{1}]" -f $name, $prio)
     $installed++
+    $installedNames += $name
 }
+
+# 安装清单：union 累积记录本套装过哪些，供 -Uninstall 精确卸载
+$manifestPath = Join-Path $targetRoot '.indie-dev-skills.json'
+$existing = @()
+if (Test-Path $manifestPath) { $existing = @(Get-Content $manifestPath -Raw | ConvertFrom-Json) }
+@($existing + $installedNames | Select-Object -Unique) | ConvertTo-Json | Set-Content -Path $manifestPath -Encoding UTF8
 
 Write-Host "`n已安装 $installed 个 skill 到 $targetRoot（跳过 $skipped 个）"
 Write-Host "新开会话后输入 /skills 验证；或直接说「继续」读取 HANDOFF.md。"
