@@ -6,9 +6,11 @@
 ![skills](https://img.shields.io/badge/skills-21-blue) ![stages](https://img.shields.io/badge/stages-6-green) ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 
 <!-- daily-tip:start -->
-## ⭐ 今日一技
+## ⭐ 今日一技（2026-12-11）
 
-每日自动更新——来自本仓 skills 体系的实践规则轮换，详见 [往期归档](daily/archive/)。
+> 定价页最多 3 档（3 档比 4+ 档转化约高 14%）；免费档天花板要「用到就会撞墙且撞得开心」。
+
+—— 出自 [`pricing-design`](skills/design/pricing-design/SKILL.md)，每日自动轮换 · [往期归档](daily/archive/)
 <!-- daily-tip:end -->
 
 **为什么存在**：独立开发者一个人扮演产品、设计、开发、测试、运维、市场、客服全部角色。
