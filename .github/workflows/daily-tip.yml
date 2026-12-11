@@ -1,0 +1,25 @@
+name: daily-tip
+
+on:
+  schedule:
+    - cron: '17 2 * * *'   # UTC 02:17 = 北京时间 10:17（错开整点高峰；距次日零点余量大）
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-tip
+  cancel-in-progress: false
+
+jobs:
+  tip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render today's tip
+        run: |
+          git config user.name  "ikoobee"
+          git config user.email "ikoobee@outlook.com"   # 贡献图映射：若次日绿格未亮，换成 GitHub Settings→Emails 里的 noreply 地址
+          python3 scripts/daily_tip.py
+          git push

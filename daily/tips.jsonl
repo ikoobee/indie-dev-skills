@@ -1,0 +1,203 @@
+{"id": "scope-cutter-01", "skill": "scope-cutter", "cat": "core", "tip": "MVP 不是缩小版完整产品，是「用最小成本验证核心假设」的实验——与假设无关的功能全部砍掉。"}
+{"id": "scope-cutter-02", "skill": "scope-cutter", "cat": "core", "tip": "每个保留的功能必须绑定一条关键假设或一条收入路径，两者都不沾的功能进冰箱。"}
+{"id": "scope-cutter-03", "skill": "scope-cutter", "cat": "core", "tip": "用「只有一个周末（16 小时）必须交付」逼出真正的 MVP 内核：1 个核心流程 + 最简输入输出 + 手动兜底。"}
+{"id": "scope-cutter-04", "skill": "scope-cutter", "cat": "core", "tip": "砍功能三问：砍掉它核心假设还能验证吗？没有它第一批用户会弃用吗？它是「我觉得酷」还是「用户要」？"}
+{"id": "scope-cutter-05", "skill": "scope-cutter", "cat": "core", "tip": "一句话价值主张模板：「帮助__具体人群__解决__具体痛点__，不同于__现有方案__的是__」——写不出来就先回想法验证，别动工。"}
+{"id": "scope-cutter-06", "skill": "scope-cutter", "cat": "core", "tip": "关键假设只列 1-3 条「如果错了产品就不成立」的，MVP 的唯一任务就是验证它们。"}
+{"id": "scope-cutter-07", "skill": "scope-cutter", "cat": "core", "tip": "功能分四箱：MVP（直接验证假设/阻塞收费）、v1.1（上线两周内的高频反馈）、v2（有信号再做）、冰箱（记录但不承诺）。"}
+{"id": "scope-cutter-08", "skill": "scope-cutter", "cat": "core", "tip": "规划越写越长、动手日期一拖再拖 = 功能蔓延发作，立即回分箱流程，而不是继续往计划里加条目。"}
+{"id": "scope-cutter-09", "skill": "scope-cutter", "cat": "core", "tip": "开发途中想加新功能 = 重跑一遍功能分箱，不要在原计划上打补丁。"}
+{"id": "scope-cutter-10", "skill": "scope-cutter", "cat": "core", "tip": "验收标准写成可测试的表述——后续 TDD 与上线检查都以它为基准。"}
+{"id": "tdd-workflow-01", "skill": "tdd-workflow", "cat": "core", "tip": "没有失败的测试就不写实现代码——先写一个失败的测试、确认失败原因正是「功能未实现」，再动手。"}
+{"id": "tdd-workflow-02", "skill": "tdd-workflow", "cat": "core", "tip": "每轮循环 5-15 分钟粒度：Red（一个失败测试）→ Green（最少代码通过）→ Refactor（绿灯保护下重构），小步走。"}
+{"id": "tdd-workflow-03", "skill": "tdd-workflow", "cat": "core", "tip": "Green 阶段只写让当前测试通过的最少代码，哪怕很丑；禁止顺手实现下一个功能、禁止引入当前测试不需要的抽象。"}
+{"id": "tdd-workflow-04", "skill": "tdd-workflow", "cat": "core", "tip": "测试名用业务语言（「拒绝过期许可证的激活请求」），不用 test_validate_3——写不出测试 = 接口设计有问题。"}
+{"id": "tdd-workflow-05", "skill": "tdd-workflow", "cat": "core", "tip": "修 bug 的第一步永远是先写一个复现 bug 的失败测试，修完让它永久留在套件里防回归。"}
+{"id": "tdd-workflow-06", "skill": "tdd-workflow", "cat": "core", "tip": "红线：不为让测试通过而修改测试期望值（除非需求真的变了）；测试里不写条件分支和吞错的 try-catch。"}
+{"id": "tdd-workflow-07", "skill": "tdd-workflow", "cat": "core", "tip": "每轮 Green 后跑全量测试套件确认无回归，再进下一轮。"}
+{"id": "tdd-workflow-08", "skill": "tdd-workflow", "cat": "core", "tip": "项目没有测试框架时先配最小框架（Vitest/pytest），不要跳过直接裸写。"}
+{"id": "tdd-workflow-09", "skill": "tdd-workflow", "cat": "core", "tip": "功能完成全绿后加跑 /code-review；涉及鉴权/支付/用户数据的改动再加跑 /security-review。"}
+{"id": "tdd-workflow-10", "skill": "tdd-workflow", "cat": "core", "tip": "每完成一个完整功能单元就 git commit——小步提交让回滚和审查都有粒度。"}
+{"id": "session-handoff-01", "skill": "session-handoff", "cat": "core", "tip": "每次会话结束花 1 分钟覆盖写 HANDOFF.md——笔记是快照不是日志，把碎片时间的恢复成本降到 1 分钟以内。"}
+{"id": "session-handoff-02", "skill": "session-handoff", "cat": "core", "tip": "HANDOFF 三要素：现在在哪（一句话）、进行中（具体到文件/行号与当前卡点）、下一步（第一件事要能直接动手）。"}
+{"id": "session-handoff-03", "skill": "session-handoff", "cat": "core", "tip": "会话开始检测到 HANDOFF.md 就读取并 3 句话汇报：在哪/卡在哪/建议先做什么——不重新探索项目。"}
+{"id": "session-handoff-04", "skill": "session-handoff", "cat": "core", "tip": "关键决策一节写「选了 A 不是 B，因为……」——防止下次会话把已经拍板的事重新讨论一遍。"}
+{"id": "session-handoff-05", "skill": "session-handoff", "cat": "core", "tip": "长任务被截断前，主动留一份简化版交接笔记（哪怕只有进行中和下一步两节）。"}
+{"id": "session-handoff-06", "skill": "session-handoff", "cat": "core", "tip": "进行中条目要具体到 src/payments/webhook.ts:42 这种文件/函数/行级别——「写了一半」四个字没有恢复价值。"}
+{"id": "session-handoff-07", "skill": "session-handoff", "cat": "core", "tip": "HANDOFF 含测试密钥等敏感信息时，脱敏或 gitignore 二选一，收尾时主动提示。"}
+{"id": "session-handoff-08", "skill": "session-handoff", "cat": "core", "tip": "单人项目建议 HANDOFF 入库（换机器也能续）；SCOPE.md 记录「该做什么」，HANDOFF 记录「做到哪了」。"}
+{"id": "session-handoff-09", "skill": "session-handoff", "cat": "core", "tip": "每个工作块结束（哪怕只干了 20 分钟）都花 1 分钟更新交接笔记——习惯比格式重要。"}
+{"id": "idea-validation-01", "skill": "idea-validation", "cat": "core", "tip": "注意力不等于付费意愿：waitlist 转化高只说明有人好奇，预售/定金才是真信号——验证阶梯越往上证据越硬。"}
+{"id": "idea-validation-02", "skill": "idea-validation", "cat": "core", "tip": "问过去行为不问未来意愿：「你现在怎么解决、上次遇到是什么时候、花过多少钱」才有价值，「你会用吗」毫无价值。"}
+{"id": "idea-validation-03", "skill": "idea-validation", "cat": "core", "tip": "验证要在 1-2 周内走完，超过两周的「验证」往往变成了拖延；拿到一个够硬的信号就动手。"}
+{"id": "idea-validation-04", "skill": "idea-validation", "cat": "core", "tip": "快速过滤四问（30 分钟）：谁的具体什么痛点？现在怎么解决？在哪里聚集？为什么是你？答不上来先补课。"}
+{"id": "idea-validation-05", "skill": "idea-validation", "cat": "core", "tip": "社区研究搜过去时的抱怨帖：how do you deal with X / frustrated with X / X alternatives——用户原话收集起来就是落地页文案素材。"}
+{"id": "idea-validation-06", "skill": "idea-validation", "cat": "core", "tip": "waitlist 冒烟判读：访客→邮箱转化 15-25% 为强信号，低于 5% 是痛点或表达问题，迭代文案再测一轮。"}
+{"id": "idea-validation-07", "skill": "idea-validation", "cat": "core", "tip": "预售是金标准：1-2 周内卖出 5-10 单 > 1000 个 waitlist 邮箱；用「未达目标全额退款」降低阻力。"}
+{"id": "idea-validation-08", "skill": "idea-validation", "cat": "core", "tip": "Fake Door 近零成本测需求：在已有页面放未实现功能的入口，统计点击率衡量真实需求强度。"}
+{"id": "idea-validation-09", "skill": "idea-validation", "cat": "core", "tip": "「他们现在怎么解决」问不出答案要警惕——没有替代方案的市场通常不存在。"}
+{"id": "idea-validation-10", "skill": "idea-validation", "cat": "core", "tip": "验证结论落盘：已立项项目写 VALIDATION.md、想法阶段写 prototypes/RESEARCH.md——判定是可回看的快照，不是聊天记录。"}
+{"id": "ui-ux-design-01", "skill": "ui-ux-design", "cat": "design", "tip": "设计令牌 + 字体比例 + 状态设计三件事吃掉 80% 的观感收益——先做对这三件，不逐组件手调。"}
+{"id": "ui-ux-design-02", "skill": "ui-ux-design", "cat": "design", "tip": "单色优先：中性 9 阶灰 + 主色 5 阶（只用在 CTA/链接/焦点等行动处）+ 语义 3 色（默认色盲可辨）。"}
+{"id": "ui-ux-design-03", "skill": "ui-ux-design", "cat": "design", "tip": "字号用模数比例（约 1.25）生成一组关系，不是四个任意数字；间距一律 4 的倍数。"}
+{"id": "ui-ux-design-04", "skill": "ui-ux-design", "cat": "design", "tip": "防 AI 模板脸三件套：紫蓝渐变 hero、Inter 一把梭、同质圆角卡片堆叠——命中任何一件就改。"}
+{"id": "ui-ux-design-05", "skill": "ui-ux-design", "cat": "design", "tip": "标题字体避开 Inter/Roboto/系统默认——换一款有个性的字体成本极低、辨识度极高。"}
+{"id": "ui-ux-design-06", "skill": "ui-ux-design", "cat": "design", "tip": "每个页面补齐六态：空状态（引导动作不是空白）、加载（超 300ms 出反馈，骨架屏优于转圈）、错误（人话+恢复动作）、焦点（键盘可见 focus ring）、悬停、404 回家路径。"}
+{"id": "ui-ux-design-07", "skill": "ui-ux-design", "cat": "design", "tip": "眯眼测试：页面元素要能明显分出 3 层以上层级；组件间距大于组内间距（分组法则）。"}
+{"id": "ui-ux-design-08", "skill": "ui-ux-design", "cat": "design", "tip": "移动视口 375px 过一遍：触控目标不低于 44px、无横向滚动、字号不缩没。"}
+{"id": "ui-ux-design-09", "skill": "ui-ux-design", "cat": "design", "tip": "不自己发明组件样式：改令牌就好——视觉升级 = 改令牌一处，全站生效。"}
+{"id": "ui-ux-design-10", "skill": "ui-ux-design", "cat": "design", "tip": "图标别全用 emoji（换一套线性图标库）；动效只给一个焦点动效——「处处微弹跳」是一眼假信号。"}
+{"id": "pricing-design-01", "skill": "pricing-design", "cat": "design", "tip": "定价先回答「按什么收钱」（价值指标：席位/项目数/调用量/域名数）再谈档位——好指标 = 用户理解、随成功增长、可预测。"}
+{"id": "pricing-design-02", "skill": "pricing-design", "cat": "design", "tip": "定价页最多 3 档（3 档比 4+ 档转化约高 14%）；免费档天花板要「用到就会撞墙且撞得开心」。"}
+{"id": "pricing-design-03", "skill": "pricing-design", "cat": "design", "tip": "高档的存在是价格锚——让主推档显得划算，哪怕没人买；SSO/审计/优先支持放高档。"}
+{"id": "pricing-design-04", "skill": "pricing-design", "cat": "design", "tip": "年付设为默认选中（年付采纳率约 +19%），月/年切换放同一屏。"}
+{"id": "pricing-design-05", "skill": "pricing-design", "cat": "design", "tip": "折扣表达用「2 个月免费」而非「-17%」，并展示绝对金额节省；尾数用 9 或 5。"}
+{"id": "pricing-design-06", "skill": "pricing-design", "cat": "design", "tip": "早鸟限时 7-14 天 + 限量前 50 名双紧迫；14 天无理由退款是独立开发者的信任杠杆，几乎总能提升净收入。"}
+{"id": "pricing-design-07", "skill": "pricing-design", "cat": "design", "tip": "模式选型：价值随使用持续消耗（服务器/AI 成本）→ 订阅或用量制；工具/桌面/模板类 → 买断或买断+大版本付费。"}
+{"id": "pricing-design-08", "skill": "pricing-design", "cat": "design", "tip": "定价页结构：价值标题 → 周期切换 → 档位卡片（主推档放大描边+徽标）→ 差异集中 3-5 行的对比表 → FAQ 4-6 条 → 底部弱化 CTA。"}
+{"id": "pricing-design-09", "skill": "pricing-design", "cat": "design", "tip": "上线后看档位分布：主推档选择率低于 60% → 档位差异重画；每季度做一次提价实验（新用户新价、老用户锁定）。"}
+{"id": "pricing-design-10", "skill": "pricing-design", "cat": "design", "tip": "先验证价格再优化转化——敢不敢收钱、收多少，比页面长什么样重要；调价必须同步定价页、结账页、条款三处。"}
+{"id": "proto-mock-01", "skill": "proto-mock", "cat": "design", "tip": "原型只为回答一个问题——动手前先声明验证什么（流程通不通/布局爽不爽/会不会点），与该问题无关的屏一律不做。"}
+{"id": "proto-mock-02", "skill": "proto-mock", "cat": "design", "tip": "原型是单文件 HTML + 零依赖：CSS/JS 全内联，浏览器直接打开——引入框架或构建工具就毁了「发个文件就能看」。"}
+{"id": "proto-mock-03", "skill": "proto-mock", "cat": "design", "tip": "假数据真交互：数据写死在 JS 对象里，但点击、切换、跳转必须真实可操作——用户点不动的原型不如截图。"}
+{"id": "proto-mock-04", "skill": "proto-mock", "cat": "design", "tip": "30 分钟原则：生成+调整超时 = 原型范围太大，回去裁剪流程再来；超过 3 屏的部分标记「不在本次范围」。"}
+{"id": "proto-mock-05", "skill": "proto-mock", "cat": "design", "tip": "原型代码不进生产——验证完即扔或归档；「原型慢慢改成产品」只会产出屎山，真开发从头起工程。"}
+{"id": "proto-mock-06", "skill": "proto-mock", "cat": "design", "tip": "原型只放两个固定位置：已有项目 docs/prototypes/、想法阶段工作区 prototypes/；命名用日期前缀强化丢弃心态。"}
+{"id": "proto-mock-07", "skill": "proto-mock", "cat": "design", "tip": "屏切换用 hash 路由（支持浏览器前进后退），状态用 data-state 属性驱动显隐，异步用 setTimeout 模拟 800ms 加载节奏。"}
+{"id": "proto-mock-08", "skill": "proto-mock", "cat": "design", "tip": "原型顶部放一行标记（日期 + 验证问题），防止别人当成成品；原型阶段不调视觉——那是设计阶段的事。"}
+{"id": "proto-mock-09", "skill": "proto-mock", "cat": "design", "tip": "验证动作是原型的唯一目的：给 3-5 个目标用户操作，观察卡在哪屏、点了哪里预期外、什么没看懂。"}
+{"id": "landing-page-01", "skill": "landing-page", "cat": "design", "tip": "着陆页只干一件事：把「有这个痛点的人」变成「留下联系方式/付费的人」——转化率优先于美观，美观服务于信任。"}
+{"id": "landing-page-02", "skill": "landing-page", "cat": "design", "tip": "首屏 5 秒测试：访客不滚动能否明白「这是什么、给谁、能干嘛」。"}
+{"id": "landing-page-03", "skill": "landing-page", "cat": "design", "tip": "Hero 标题写结果不写功能：「3 秒换好证件照，不用再跑照相馆」好过「智能照片处理引擎」；CTA 主按钮动词+收益，一个主 CTA 即可。"}
+{"id": "landing-page-04", "skill": "landing-page", "cat": "design", "tip": "首屏视觉用产品真实截图或 GIF，不用插画装饰——首屏决定 80% 的去留。"}
+{"id": "landing-page-05", "skill": "landing-page", "cat": "design", "tip": "痛点共鸣区放 2-3 条用户原话（想法验证阶段收集的引用），比自夸文案可信十倍。"}
+{"id": "landing-page-06", "skill": "landing-page", "cat": "design", "tip": "方案展示压缩到 3 步以内，每步一句话配真实界面截图。"}
+{"id": "landing-page-07", "skill": "landing-page", "cat": "design", "tip": "没有社会证明积累时，诚实展示「早期用户计划」权益——伪造证明被识破的代价远大于转化收益。"}
+{"id": "landing-page-08", "skill": "landing-page", "cat": "design", "tip": "waitlist 冒烟只埋三个事件：page_view / cta_click / email_submit——email_submit ÷ page_view 达 15-25% 为强信号。"}
+{"id": "landing-page-09", "skill": "landing-page", "cat": "design", "tip": "技术静态优先（Astro/纯 HTML+Tailwind），秒开是转化前提；中英双语默认英文主版本，不要机器翻译味。"}
+{"id": "mvp-scaffold-01", "skill": "mvp-scaffold", "cat": "develop", "tip": "MVP 选型服务于 2-4 周交付，不服务于简历——选最熟的不选最潮的；冲突时问「哪条路线让我下周就能给真实用户演示」。"}
+{"id": "mvp-scaffold-02", "skill": "mvp-scaffold", "cat": "develop", "tip": "复杂度预算：能静态不动态、能单体不分服务、能托管不自建。"}
+{"id": "mvp-scaffold-03", "skill": "mvp-scaffold", "cat": "develop", "tip": "骨架完成 = 四件事齐：跑得起来 + 测试就位 + 环境变量模板 + README 三行启动法。"}
+{"id": "mvp-scaffold-04", "skill": "mvp-scaffold", "cat": "develop", "tip": "选型速查：无登录支付的工具站→静态路线；SaaS→Next.js+Supabase；库/CLI→tsup+Vitest+changesets；移动→Flutter；桌面→Tauri；扩展→WXT/MV3。"}
+{"id": "mvp-scaffold-05", "skill": "mvp-scaffold", "cat": "develop", "tip": "AI 应用的密钥永远走服务端代理下发，永不进前端代码。"}
+{"id": "mvp-scaffold-06", "skill": "mvp-scaffold", "cat": "develop", "tip": "开工守卫：目标目录已存在同名项目就停下来问用户，严禁覆盖。"}
+{"id": "mvp-scaffold-07", "skill": "mvp-scaffold", "cat": "develop", "tip": "新项目 CLAUDE.md 顶部写模式声明 mode: oss/commercial/hybrid 与 cost-cap: $10/mo，后续所有流程据此分支。"}
+{"id": "mvp-scaffold-08", "skill": "mvp-scaffold", "cat": "develop", "tip": ".gitignore 预置非必要文件：CLAUDE.md、HANDOFF.md、个人脚本 tools/、站点验证文件——只留本地，不入版本库。"}
+{"id": "mvp-scaffold-09", "skill": "mvp-scaffold", "cat": "develop", "tip": "私有仓同样必须有 CI——没人看见挂掉比公开挂掉更危险；留意 Actions 免费分钟配额。"}
+{"id": "mvp-scaffold-10", "skill": "mvp-scaffold", "cat": "develop", "tip": "启动即埋三个钩子：错误上报 DSN、分析脚本位、HANDOFF.md 占位——上线前的检查都依赖它们就位。"}
+{"id": "payments-setup-01", "skill": "payments-setup", "cat": "develop", "tip": "先选渠道再写代码——渠道决定税务责任、集成方式甚至架构。"}
+{"id": "payments-setup-02", "skill": "payments-setup", "cat": "develop", "tip": "个人开发者无海外主体收全球钱 → MoR（LemonSqueezy/Paddle/Polar）——约 2% 溢价买掉全球 VAT/发票/合规，几乎总是值的。"}
+{"id": "payments-setup-03", "skill": "payments-setup", "cat": "develop", "tip": "国内市场个人收款走虎皮椒/XORPAY 等聚合；小程序内必须用微信支付。"}
+{"id": "payments-setup-04", "skill": "payments-setup", "cat": "develop", "tip": "权益以 webhook 为准，不信结账回跳——成功回跳页只做「处理中」提示。"}
+{"id": "payments-setup-05", "skill": "payments-setup", "cat": "develop", "tip": "webhook 三条红线：每请求验签（失败 401）、按 event.id 幂等去重（重试是常态）、先 200 后处理（不在 handler 里做慢活）。"}
+{"id": "payments-setup-06", "skill": "payments-setup", "cat": "develop", "tip": "订阅必处理四事件：checkout.completed 发权益、subscription.updated 同步升降级、subscription.deleted 收回权益、扣款失败进催款宽限。"}
+{"id": "payments-setup-07", "skill": "payments-setup", "cat": "develop", "tip": "扣款失败给 3-7 天宽限期（催款邮件 1-2 封），到期仍失败才降级——立刻掐断会把可挽回用户推走。"}
+{"id": "payments-setup-08", "skill": "payments-setup", "cat": "develop", "tip": "权益检查封装成单一函数全站引用；订阅管理交给渠道的客户门户，不自建升降级 UI。"}
+{"id": "payments-setup-09", "skill": "payments-setup", "cat": "develop", "tip": "切生产密钥后先打一笔真实小额订单再开放——真实钱测真实链路，完事退款。"}
+{"id": "payments-setup-10", "skill": "payments-setup", "cat": "develop", "tip": "卖数字内容/license key 是独立开发者近零成本默认路线——用 MoR 原生交付，别自建发货。"}
+{"id": "pre-release-qa-01", "skill": "pre-release-qa", "cat": "test", "tip": "独立开发者的 QA = 测关键路径不追覆盖率：注册→核心功能→付费这条链断了才致命。"}
+{"id": "pre-release-qa-02", "skill": "pre-release-qa", "cat": "test", "tip": "E2E 只写 5-8 个「如果坏了用户会走」的场景，其余交给单测；用 codegen 录制再修，不手写选择器。"}
+{"id": "pre-release-qa-03", "skill": "pre-release-qa", "cat": "test", "tip": "选择器优先 data-testid 避免 UI 改版连坐；登录态用 storageState 复用，不要每个测试都注册新号。"}
+{"id": "pre-release-qa-04", "skill": "pre-release-qa", "cat": "test", "tip": "支付必须走完整个生命周期不是只测一次成功付款：成功/拒付卡/试用到期/催款失败/升降级/取消/重发幂等，7 场景一个不少。"}
+{"id": "pre-release-qa-05", "skill": "pre-release-qa", "cat": "test", "tip": "Stripe 系用 Test Clocks 加速时间模拟试用到期与续费。"}
+{"id": "pre-release-qa-06", "skill": "pre-release-qa", "cat": "test", "tip": "跨端快查：375/768/1280 三档视口 + 一门非 Chromium 浏览器；Lighthouse 各项不低于 90，axe 扫对比度/alt/键盘可达。"}
+{"id": "pre-release-qa-07", "skill": "pre-release-qa", "cat": "test", "tip": "AI 功能测试断言结构不断言全文：JSON schema 校验 + 关键字段存在/类型；同一输入跑 5 次抽检一致性。"}
+{"id": "pre-release-qa-08", "skill": "pre-release-qa", "cat": "test", "tip": "回归清单六件套：环境变量生产值逐项对照、会话过期跳登录、权限边界 403/404、空状态渲染、迁移演练过、回滚不超 3 步。"}
+{"id": "pre-release-qa-09", "skill": "pre-release-qa", "cat": "test", "tip": "QA 的输出是 GO/NO-GO 报告不是测试日志——阻断项列表为空才 GO。"}
+{"id": "pre-release-qa-10", "skill": "pre-release-qa", "cat": "test", "tip": "本地测得好不等于线上跑得对——任何部署/发版前都要过一遍；支付登录等关键路径改动后加跑。"}
+{"id": "dep-audit-01", "skill": "dep-audit", "cat": "test", "tip": "每个依赖都是供应链风险 + 维护负担——审计三关顺序：安全 → 合法 → 必要，三关全过才准进。"}
+{"id": "dep-audit-02", "skill": "dep-audit", "cat": "test", "tip": "安全扫描命令速查：npm audit --production / pip-audit / govulncheck / cargo audit；跨语言统一提交锁文件到 osv.dev 批量扫。"}
+{"id": "dep-audit-03", "skill": "dep-audit", "cat": "test", "tip": "有修复的漏洞立刻修（破坏性升级先跑测试）；无修复的评估可达性、记录豁免理由和复查日期——不留记录的豁免就是遗忘。"}
+{"id": "dep-audit-04", "skill": "dep-audit", "cat": "test", "tip": "License 是法律问题不是技术问题：GPL/AGPL 传染能毁掉商业产品的闭源权利——闭源项目任何 GPL 依赖直接阻断。"}
+{"id": "dep-audit-05", "skill": "dep-audit", "cat": "test", "tip": "查不到 license（UNKNOWN）的依赖按不可用处理，绝不默认放行；无 LICENSE 文件的包默认保留所有权利。"}
+{"id": "dep-audit-06", "skill": "dep-audit", "cat": "test", "tip": "依赖替代升级序：先找 MIT/Apache 等价 → 再评估商业授权 → 隔离方案（进程/网络边界）最后。"}
+{"id": "dep-audit-07", "skill": "dep-audit", "cat": "test", "tip": "必要性三问：标准库或 5 行代码能不能替代？维护者还活跃吗？有没有功能重叠的包已在（两个日期库同存 = 删一个）。"}
+{"id": "dep-audit-08", "skill": "dep-audit", "cat": "test", "tip": "新依赖入关时单次快跑 1-2 步即可，全流程留给发布前；每月一次周期快扫。"}
+{"id": "dep-audit-09", "skill": "dep-audit", "cat": "test", "tip": "锁文件必须提交（pnpm-lock.yaml/package-lock.json）——审计与复现都依赖它。"}
+{"id": "oss-launch-01", "skill": "oss-launch", "cat": "launch", "tip": "发布是序列战不是单点：同一周内 Show HN → PH → Reddit/X → 中文渠道依次引爆互相导流；尖峰流量衰减快，长尾靠 awesome lists + 教程 + 搜索。"}
+{"id": "oss-launch-02", "skill": "oss-launch", "cat": "launch", "tip": "讲问题不讲产品——所有渠道文案核心是「我遇到了 X 痛苦，这样解决的」；开发者社区对营销腔零容忍。"}
+{"id": "oss-launch-03", "skill": "oss-launch", "cat": "launch", "tip": "发布后 48 小时是全程响应窗口：每条评论都回，诚恳具体；被踩也别争。"}
+{"id": "oss-launch-04", "skill": "oss-launch", "cat": "launch", "tip": "前置检查缺一不发布：README 首屏价值+GIF+2 分钟 quickstart、脱敏通过（含 git 历史）、LICENSE/description/topics、可演示活入口、issue 模板。"}
+{"id": "oss-launch-05", "skill": "oss-launch", "cat": "launch", "tip": "Show HN 标题公式：Show HN: 做了什么 — 解决什么问题，平实无形容词；发布后 1 分钟内自己补首评（为什么做/技术选择/局限）。"}
+{"id": "oss-launch-06", "skill": "oss-launch", "cat": "launch", "tip": "Product Hunt 提前 1-2 天约好 3-5 个真实支持者（不买票——刷票会被封），当天 0 点起全程值守。"}
+{"id": "oss-launch-07", "skill": "oss-launch", "cat": "launch", "tip": "Reddit 发帖先看版规：发「开发故事」帖，链接放正文不放标题；X 上 build-in-public 线程（过程截图+数据+教训）比「我发布了」有效 10 倍。"}
+{"id": "oss-launch-08", "skill": "oss-launch", "cat": "launch", "tip": "中文渠道：V2EX 分享节点发开发故事、链接只在文末自然给出（社区极度反感硬广）；掘金发实现原理向技术文不是产品文。"}
+{"id": "oss-launch-09", "skill": "oss-launch", "cat": "launch", "tip": "长尾铺设：5-10 个相关 awesome lists 按各自格式提 PR；docs 写 2-3 篇场景教程吃 Google 长期流量。"}
+{"id": "oss-launch-10", "skill": "oss-launch", "cat": "launch", "tip": "发布一周后写复盘文（数据公开）发 indiehackers/X——复盘文是可靠的第二波流量。"}
+{"id": "oss-readme-01", "skill": "oss-readme", "cat": "launch", "tip": "README 是 star 转化率最高的页面——访客 10 秒内决定去留，首屏决定一切。"}
+{"id": "oss-readme-02", "skill": "oss-readme", "cat": "launch", "tip": "GitHub SEO 三件套 = 仓库名 + description + topics（GitHub/Google 索引的真实来源）——仓库名用可搜索关键词组合，不用项目绰号。"}
+{"id": "oss-readme-03", "skill": "oss-readme", "cat": "launch", "tip": "description 公式：是什么 + 给谁 + 最大卖点，不超 120 字符且卖点落在截断线前——A cool tool 是反例。"}
+{"id": "oss-readme-04", "skill": "oss-readme", "cat": "launch", "tip": "Quickstart 必须 2 分钟内可复制粘贴跑通——跑不起来的 star 是无效社交货币；安装命令前不前置任何非必需配置。"}
+{"id": "oss-readme-05", "skill": "oss-readme", "cat": "launch", "tip": "README 结构：一句话 blockquote → badges 一行 → 15-30 秒真实操作 GIF → 三段式卖点（说结果不说功能）→ Quickstart → 差异表 → License 最后。"}
+{"id": "oss-readme-06", "skill": "oss-readme", "cat": "launch", "tip": "首屏不放长篇「为什么我做这个」的故事（挪到底部或博客）；徽章不超一行、GIF 不超 3 个。"}
+{"id": "oss-readme-07", "skill": "oss-readme", "cat": "launch", "tip": "差异表诚实不贬低竞品；截图/GIF 用真实界面不用概念图——访客感觉被误导比没演示更糟。"}
+{"id": "oss-readme-08", "skill": "oss-readme", "cat": "launch", "tip": "英文主版本 + README.zh-CN.md，顶部放语言切换链接——别让两个版本的内容漂移。"}
+{"id": "oss-readme-09", "skill": "oss-readme", "cat": "launch", "tip": "战略文档、交接笔记、收入数据、凭据不进 README、docs 和 git 历史——发布前过一遍禁放清单。"}
+{"id": "oss-readme-10", "skill": "oss-readme", "cat": "launch", "tip": "About 栏填 website + releases（仓库页唯一出站链接位）；topics 混搭大类与精确词。"}
+{"id": "product-launch-01", "skill": "product-launch", "cat": "launch", "tip": "先软后硬：beta 软发布暴露问题 → 修复 → 正式发布放大——跳过软发布 = 用最大流量测试最脆弱版本。"}
+{"id": "product-launch-02", "skill": "product-launch", "cat": "launch", "tip": "beta 软发布渠道收窄到小圈子（waitlist 前 20-50 人），目标是真实支付 5-10 单，不扩散。"}
+{"id": "product-launch-03", "skill": "product-launch", "cat": "launch", "tip": "发布日是数据起点不是终点：当天只求不炸+接住流量，转化优化看次周数据。"}
+{"id": "product-launch-04", "skill": "product-launch", "cat": "launch", "tip": "发布前夜清单：上线终检全绿、版本三处一致+tag/CHANGELOG、QA 全量+回滚演练、三版文案素材、告警上线。"}
+{"id": "product-launch-05", "skill": "product-launch", "cat": "launch", "tip": "发布日红线：发现支付/数据问题立刻下购买入口修好再开（丑闻小于数据事故）；不当场改价格。"}
+{"id": "product-launch-06", "skill": "product-launch", "cat": "launch", "tip": "发布日全天值守：评论 30 分钟内回复、监控面板每小时看一眼、流量超预期有排队页预案。"}
+{"id": "product-launch-07", "skill": "product-launch", "cat": "launch", "tip": "各渠道通知错开 1-2 小时发送，避免同一来源刷屏判定。"}
+{"id": "product-launch-08", "skill": "product-launch", "cat": "launch", "tip": "发布后 1-2 周复盘三件套：数据复盘（流量来源×漏斗×留存）、反馈集中分诊、复盘文（数据全公开）带来二波。"}
+{"id": "product-launch-09", "skill": "product-launch", "cat": "launch", "tip": "未转化访客的召回：改进首屏价值主张 + 邮件通知 waitlist「大更新」。"}
+{"id": "ship-check-01", "skill": "ship-check", "cat": "launch", "tip": "独立开发者最常见的翻车不是大 bug，是忘了配环境变量、漏了错误处理、没有隐私政策这类机械遗漏——清单就是解药。"}
+{"id": "ship-check-02", "skill": "ship-check", "cat": "launch", "tip": "上线前五维全绿才 GO（技术/SEO/分析/合规/商务），任何一维有阻断项 = NO-GO 修完重跑。"}
+{"id": "ship-check-03", "skill": "ship-check", "cat": "launch", "tip": "双态判定：区分「本地 GO」（代码配置就绪）与「公网 GO」（可公开访问）——大量翻车是前者就绪、后者还差部署资产。"}
+{"id": "ship-check-04", "skill": "ship-check", "cat": "launch", "tip": "隐私政策 + 服务条款页面是法律必需不是可选；事务邮件四件套（欢迎/收据/重置密码/取消确认）要配 SPF/DKIM。"}
+{"id": "ship-check-05", "skill": "ship-check", "cat": "launch", "tip": "环境变量对照 .env.example 逐项检查无占位符残留；错误上报配好后先发一笔测试事件确认链路通。"}
+{"id": "ship-check-06", "skill": "ship-check", "cat": "launch", "tip": "SEO 六件：每页独立 title/meta、OG 图 1200x630 真图、sitemap+robots、favicon 全套、站长平台验证提交、结构化数据。"}
+{"id": "ship-check-07", "skill": "ship-check", "cat": "launch", "tip": "权限边界测试：A 用户访问 B 用户资源要 403/404 而非泄露——进了回归清单就不许再出。"}
+{"id": "ship-check-08", "skill": "ship-check", "cat": "launch", "tip": "支付生产链路验证 = 真实小额订单打过一笔并退款。"}
+{"id": "ship-check-09", "skill": "ship-check", "cat": "launch", "tip": "回滚方案不超 3 步且演练过——上一版本 tag/镜像必须在。"}
+{"id": "ship-check-10", "skill": "ship-check", "cat": "launch", "tip": "首次上线五维全量并结果存档；此后每次发布只跑技术维全项 + 改动相关项。"}
+{"id": "oss-community-01", "skill": "oss-community", "cat": "operate", "tip": "开源项目的复利资产不是代码是社区——issue 响应速度和 PR 合并率直接决定第二个贡献者会不会来。"}
+{"id": "oss-community-02", "skill": "oss-community", "cat": "operate", "tip": "第一个贡献者的体验决定第十个：常备 3-5 个 good first issue，描述写到「新人可独立完成」（背景+改哪里+验收标准）。"}
+{"id": "oss-community-03", "skill": "oss-community", "cat": "operate", "tip": "issue 五分法：bug 可复现→当场修、信息不足→请补全（14 天无回应自动关）、功能请求→不承诺、使用问题→答完转讨论区、重复→礼貌关闭链接原帖。"}
+{"id": "oss-community-04", "skill": "oss-community", "cat": "operate", "tip": "issue 响应速度目标：48 小时内至少一个人工回复（哪怕是「本周看」）。"}
+{"id": "oss-community-05", "skill": "oss-community", "cat": "operate", "tip": "贡献指南两硬规则：必须含 inbound=outbound 授权声明；环境/测试命令从项目真实文件提取禁止编造——跑不通第一条命令就不会有第二条。"}
+{"id": "oss-community-06", "skill": "oss-community", "cat": "operate", "tip": "CONTRIBUTING 要短（一屏内）+ 命令可复制 + 「不确定就直接开 issue 问」的低门槛邀请。"}
+{"id": "oss-community-07", "skill": "oss-community", "cat": "operate", "tip": "PR review 三层反馈分开标：阻断（必须改）/建议（可不改）/赞赏；小 PR（文档/测试）快速合并给贡献者正反馈。"}
+{"id": "oss-community-08", "skill": "oss-community", "cat": "operate", "tip": "自己改不如教对方改：「这里建议 X，你可以试试」——培养的是长期贡献者。"}
+{"id": "oss-community-09", "skill": "oss-community", "cat": "operate", "tip": "Showcase 页是内容复利引擎：用户提交 PR 上榜自己项目，每收录一个 = 一个自来水传播者。"}
+{"id": "growth-analytics-01", "skill": "growth-analytics", "cat": "operate", "tip": "指标服务决策：每个指标必须挂一个「如果它变坏我会做什么动作」，挂不上动作的指标是装饰。"}
+{"id": "growth-analytics-02", "skill": "growth-analytics", "cat": "operate", "tip": "单人产品看板就四个数，多了是自欺——商业（净 MRR/流失/激活率/漏斗），开源（star 增速/clone/PR 合并率/转化）。"}
+{"id": "growth-analytics-03", "skill": "growth-analytics", "cat": "operate", "tip": "连续两个月净 MRR 负增长 → 冻结新功能全力修留存——决策规则写死，对抗情绪。"}
+{"id": "growth-analytics-04", "skill": "growth-analytics", "cat": "operate", "tip": "激活率低于 40% → 优先改 onboarding 不做拉新——漏桶先补洞。"}
+{"id": "growth-analytics-05", "skill": "growth-analytics", "cat": "operate", "tip": "star 涨 clone 不涨 = 围观型项目；发布 4 周后 star 增速归零 = 无长尾，回去铺教程和 awesome lists。"}
+{"id": "growth-analytics-06", "skill": "growth-analytics", "cat": "operate", "tip": "埋点只埋关键事件（注册/激活/付费/取消），别超 10 个；命名用 对象_动作 格式，不造同义事件。"}
+{"id": "growth-analytics-07", "skill": "growth-analytics", "cat": "operate", "tip": "事件定义记在 docs/metrics.md——防止半年后自己看不懂自己的埋点。"}
+{"id": "growth-analytics-08", "skill": "growth-analytics", "cat": "operate", "tip": "每周 30 分钟固定模板回顾：四数对比上周 → 最大异常+我的假设 → 下周唯一焦点（只许一个）→ 决策规则触发情况。"}
+{"id": "growth-analytics-09", "skill": "growth-analytics", "cat": "operate", "tip": "流失诊断按队列×流失周数画表：集中第 1 周流失 = 期望错配（营销过度承诺）；第 4-8 周 = 价值不足或竞品迁移。"}
+{"id": "growth-analytics-10", "skill": "growth-analytics", "cat": "operate", "tip": "每次问新付费用户「怎么找到我们的」——积累暗漏斗数据。"}
+{"id": "feedback-loop-01", "skill": "feedback-loop", "cat": "operate", "tip": "反馈必须闭环：收集 → 决策 → 上线 → 通知提出者——断在任何一环，下一条反馈就没了。"}
+{"id": "feedback-loop-02", "skill": "feedback-loop", "cat": "operate", "tip": "「你提的已上线」是独立开发者性价比最高的留存动作——changelog 写「来自哪些用户的请求」并逐个通知提出者。"}
+{"id": "feedback-loop-03", "skill": "feedback-loop", "cat": "operate", "tip": "反馈分诊四分法：bug 立即修（付费用户的 bug 最高优先）、摩擦（现有功能用得难受）优先级高、新请求进评估、表扬回信感谢+求评价。"}
+{"id": "feedback-loop-04", "skill": "feedback-loop", "cat": "operate", "tip": "功能优先级三问问数据不问嗓门：阻塞收入吗（付费用户说有 X 就买→最高）、有几个独立来源的同类请求、契合主航道吗。"}
+{"id": "feedback-loop-05", "skill": "feedback-loop", "cat": "operate", "tip": "1 个用户的强烈请求不等于需求——等第二次独立出现再评估；3 个独立来源的同类请求才立项。"}
+{"id": "feedback-loop-06", "skill": "feedback-loop", "cat": "operate", "tip": "反话处理：用户说「加个导出 Excel」真实含义常是「我要把数据拿走」；说「能不能便宜点」常是价值感知不足——先强化价值别急着降价。"}
+{"id": "feedback-loop-07", "skill": "feedback-loop", "cat": "operate", "tip": "公开 roadmap 三列（做过的/在做的/考虑的）——用户看到自己的反馈出现在「考虑中」，闭环的中间态也是留存。"}
+{"id": "feedback-loop-08", "skill": "feedback-loop", "cat": "operate", "tip": "客户可见 changelog 的安全修复只写「修复安全问题」，不写漏洞细节。"}
+{"id": "feedback-loop-09", "skill": "feedback-loop", "cat": "operate", "tip": "每季清点冰箱：用户还在要的解冻，不要的删除——冰箱不清理会变成负罪感清单。"}
+{"id": "solo-ops-01", "skill": "solo-ops", "cat": "operate", "tip": "一人运维的目标不是 SRE 完美，是出事 10 分钟内知道、1 小时内能动作。"}
+{"id": "solo-ops-02", "skill": "solo-ops", "cat": "operate", "tip": "告警必须可行动：每条告警对应一个动作，否则就是狼来了；通知渠道统一到手机可达的一处。"}
+{"id": "solo-ops-03", "skill": "solo-ops", "cat": "operate", "tip": "监控三层上线当天配好：存活（拨测，连续 2 次失败才告警）、错误（新错误类型首次出现）、业务（关键事件比昨日骤降 50% 触发人工看板）。"}
+{"id": "solo-ops-04", "skill": "solo-ops", "cat": "operate", "tip": "webhook 单独告警：支付回调失败必须实时知道——它是收入管道。"}
+{"id": "solo-ops-05", "skill": "solo-ops", "cat": "operate", "tip": "事故五步：确认影响面 → 止血优先于根治（回滚/降级/扩容）→ 通告（已知悉，处理中，几点更新）→ 修复+验证 → 24 小时内复盘三行。"}
+{"id": "solo-ops-06", "skill": "solo-ops", "cat": "operate", "tip": "不在事故中做顺手重构；数据事故先保全证据快照再修复，涉及用户数据泄露必须如实通告。"}
+{"id": "solo-ops-07", "skill": "solo-ops", "cat": "operate", "tip": "成本四原则月审：默认全免费层、月固定成本上限约 $10、先证据后基建、能外包给渠道商的绝不自建。"}
+{"id": "solo-ops-08", "skill": "solo-ops", "cat": "operate", "tip": "月账单逐项过，涨幅超 20% 的项查原因；基础设施+模型 API 成本超过月收入 30% 时预警——该优化或该涨价。"}
+{"id": "solo-ops-09", "skill": "solo-ops", "cat": "operate", "tip": "备份 3-2-1 简化版：三份数据、两种介质、一份异地——没验证过恢复的备份等于没有备份，每季度真恢复一次。"}
+{"id": "solo-ops-10", "skill": "solo-ops", "cat": "operate", "tip": "每天扫一眼告警渠道（2 分钟，无告警即走）；每周与数据回顾同场看错误趋势；每月 15 分钟成本审查。"}
+{"id": "open-core-strategy-01", "skill": "open-core-strategy", "cat": "strategy", "tip": "开源的产出是受众，商业的入口是受众——衔接层唯一任务：让免费用户中的布道者自然长成付费者。"}
+{"id": "open-core-strategy-02", "skill": "open-core-strategy", "cat": "strategy", "tip": "付费墙放在「规模化/合规/省心」处，永远不放核心价值处——核心收费 = 开源承诺破产。"}
+{"id": "open-core-strategy-03", "skill": "open-core-strategy", "cat": "strategy", "tip": "变现模式速查：基础设施→托管云版；库/框架→open-core（SSO/审计/支持付费）或双许可；高人气包→赞助解锁新特性。"}
+{"id": "open-core-strategy-04", "skill": "open-core-strategy", "cat": "strategy", "tip": "工程成本阶梯从数字内容交付起步：近零成本由渠道原生交付 → 在线 key 解锁（约 50 行）→ 双仓保密 → 离线租约——升档全由客观触发，不为想象中的盗版预建基建。"}
+{"id": "open-core-strategy-05", "skill": "open-core-strategy", "cat": "strategy", "tip": "先证据后基建：付费意向 3 个独立来源以上 + waitlist 冒烟通过，才动第一档变现。"}
+{"id": "open-core-strategy-06", "skill": "open-core-strategy", "cat": "strategy", "tip": "检验付费墙位置的标准：免费版用户越成功 → 越自然撞上收费点（规模/合规/省心），而不是被人为掐脖子。"}
+{"id": "open-core-strategy-07", "skill": "open-core-strategy", "cat": "strategy", "tip": "License 立项时就选对：MIT/Apache 最大化传播；AGPL 防云厂商白嫖（SaaS 使用也须开源衍生）；双许可 = 社区免费 + 企业付费双收。"}
+{"id": "open-core-strategy-08", "skill": "open-core-strategy", "cat": "strategy", "tip": "接受外部贡献前配套授权协议（CLA/DCO），否则未来双许可/再许可会被贡献者卡住。"}
+{"id": "open-core-strategy-09", "skill": "open-core-strategy", "cat": "strategy", "tip": "季度漏斗自检：README 商业入口（克制 1-2 处）、开源版内自然出现升级提示点、repo 到定价页有埋点、重度使用者有一封自动邮件。"}
+{"id": "open-core-strategy-10", "skill": "open-core-strategy", "cat": "strategy", "tip": "先纯开源积累 3-6 个月受众与信任再亮商业层——顺序反了社区会觉得被钓鱼；发布时同步亮出路线，透明比事后解释便宜一百倍。"}

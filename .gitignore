@@ -1,0 +1,13 @@
+# 非必要文件不入版本库（2026-09-22 约定）
+CLAUDE.md
+HANDOFF.md
+tools/
+google*.html
+
+# IDE 元目录
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
