@@ -6,11 +6,11 @@
 ![skills](https://img.shields.io/badge/skills-21-blue) ![stages](https://img.shields.io/badge/stages-6-green) ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 
 <!-- daily-tip:start -->
-## ⭐ 今日一技（2026-12-11）
+## ⭐ 今日一技（2026-12-13）
 
-> 定价页最多 3 档（3 档比 4+ 档转化约高 14%）；免费档天花板要「用到就会撞墙且撞得开心」。
+> 首屏 5 秒测试：访客不滚动能否明白「这是什么、给谁、能干嘛」。
 
-—— 出自 [`pricing-design`](skills/design/pricing-design/SKILL.md)，每日自动轮换 · [往期归档](daily/archive/)
+—— 出自 [`landing-page`](skills/design/landing-page/SKILL.md)，每日自动轮换 · [往期归档](daily/archive/)
 <!-- daily-tip:end -->
 
 **为什么存在**：独立开发者一个人扮演产品、设计、开发、测试、运维、市场、客服全部角色。
