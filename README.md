@@ -6,11 +6,11 @@
 ![skills](https://img.shields.io/badge/skills-21-blue) ![stages](https://img.shields.io/badge/stages-6-green) ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 
 <!-- daily-tip:start -->
-## ⭐ 今日一技（2026-12-13）
+## ⭐ 今日一技（2026-12-14）
 
-> 首屏 5 秒测试：访客不滚动能否明白「这是什么、给谁、能干嘛」。
+> 复杂度预算：能静态不动态、能单体不分服务、能托管不自建。
 
-—— 出自 [`landing-page`](skills/design/landing-page/SKILL.md)，每日自动轮换 · [往期归档](daily/archive/)
+—— 出自 [`mvp-scaffold`](skills/develop/mvp-scaffold/SKILL.md)，每日自动轮换 · [往期归档](daily/archive/)
 <!-- daily-tip:end -->
 
 **为什么存在**：独立开发者一个人扮演产品、设计、开发、测试、运维、市场、客服全部角色。
