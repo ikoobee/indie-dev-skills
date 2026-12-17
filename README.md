@@ -6,11 +6,11 @@
 ![skills](https://img.shields.io/badge/skills-21-blue) ![stages](https://img.shields.io/badge/stages-6-green) ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 
 <!-- daily-tip:start -->
-## ⭐ 今日一技（2026-12-16）
+## ⭐ 今日一技（2026-12-17）
 
-> E2E 只写 5-8 个「如果坏了用户会走」的场景，其余交给单测；用 codegen 录制再修，不手写选择器。
+> 安全扫描命令速查：npm audit --production / pip-audit / govulncheck / cargo audit；跨语言统一提交锁文件到 osv.dev 批量扫。
 
-—— 出自 [`pre-release-qa`](skills/test/pre-release-qa/SKILL.md)，每日自动轮换 · [往期归档](daily/archive/)
+—— 出自 [`dep-audit`](skills/test/dep-audit/SKILL.md)，每日自动轮换 · [往期归档](daily/archive/)
 <!-- daily-tip:end -->
 
 **为什么存在**：独立开发者一个人扮演产品、设计、开发、测试、运维、市场、客服全部角色。
