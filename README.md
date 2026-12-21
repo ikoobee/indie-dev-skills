@@ -6,11 +6,11 @@
 ![skills](https://img.shields.io/badge/skills-21-blue) ![stages](https://img.shields.io/badge/stages-6-green) ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 
 <!-- daily-tip:start -->
-## ⭐ 今日一技（2026-12-20）
+## ⭐ 今日一技（2026-12-21）
 
-> beta 软发布渠道收窄到小圈子（waitlist 前 20-50 人），目标是真实支付 5-10 单，不扩散。
+> 上线前五维全绿才 GO（技术/SEO/分析/合规/商务），任何一维有阻断项 = NO-GO 修完重跑。
 
-—— 出自 [`product-launch`](skills/launch/product-launch/SKILL.md)，每日自动轮换 · [往期归档](daily/archive/)
+—— 出自 [`ship-check`](skills/launch/ship-check/SKILL.md)，每日自动轮换 · [往期归档](daily/archive/)
 <!-- daily-tip:end -->
 
 **为什么存在**：独立开发者一个人扮演产品、设计、开发、测试、运维、市场、客服全部角色。
