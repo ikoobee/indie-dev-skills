@@ -6,11 +6,11 @@
 ![skills](https://img.shields.io/badge/skills-21-blue) ![stages](https://img.shields.io/badge/stages-6-green) ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 
 <!-- daily-tip:start -->
-## ⭐ 今日一技（2026-12-22）
+## ⭐ 今日一技（2026-12-23）
 
-> 第一个贡献者的体验决定第十个：常备 3-5 个 good first issue，描述写到「新人可独立完成」（背景+改哪里+验收标准）。
+> 单人产品看板就四个数，多了是自欺——商业（净 MRR/流失/激活率/漏斗），开源（star 增速/clone/PR 合并率/转化）。
 
-—— 出自 [`oss-community`](skills/operate/oss-community/SKILL.md)，每日自动轮换 · [往期归档](daily/archive/)
+—— 出自 [`growth-analytics`](skills/operate/growth-analytics/SKILL.md)，每日自动轮换 · [往期归档](daily/archive/)
 <!-- daily-tip:end -->
 
 **为什么存在**：独立开发者一个人扮演产品、设计、开发、测试、运维、市场、客服全部角色。
