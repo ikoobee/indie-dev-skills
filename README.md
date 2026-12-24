@@ -6,11 +6,11 @@
 ![skills](https://img.shields.io/badge/skills-21-blue) ![stages](https://img.shields.io/badge/stages-6-green) ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 
 <!-- daily-tip:start -->
-## ⭐ 今日一技（2026-12-23）
+## ⭐ 今日一技（2026-12-24）
 
-> 单人产品看板就四个数，多了是自欺——商业（净 MRR/流失/激活率/漏斗），开源（star 增速/clone/PR 合并率/转化）。
+> 「你提的已上线」是独立开发者性价比最高的留存动作——changelog 写「来自哪些用户的请求」并逐个通知提出者。
 
-—— 出自 [`growth-analytics`](skills/operate/growth-analytics/SKILL.md)，每日自动轮换 · [往期归档](daily/archive/)
+—— 出自 [`feedback-loop`](skills/operate/feedback-loop/SKILL.md)，每日自动轮换 · [往期归档](daily/archive/)
 <!-- daily-tip:end -->
 
 **为什么存在**：独立开发者一个人扮演产品、设计、开发、测试、运维、市场、客服全部角色。
