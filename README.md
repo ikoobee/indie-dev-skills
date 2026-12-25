@@ -6,11 +6,11 @@
 ![skills](https://img.shields.io/badge/skills-21-blue) ![stages](https://img.shields.io/badge/stages-6-green) ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 
 <!-- daily-tip:start -->
-## ⭐ 今日一技（2026-12-24）
+## ⭐ 今日一技（2026-12-25）
 
-> 「你提的已上线」是独立开发者性价比最高的留存动作——changelog 写「来自哪些用户的请求」并逐个通知提出者。
+> 告警必须可行动：每条告警对应一个动作，否则就是狼来了；通知渠道统一到手机可达的一处。
 
-—— 出自 [`feedback-loop`](skills/operate/feedback-loop/SKILL.md)，每日自动轮换 · [往期归档](daily/archive/)
+—— 出自 [`solo-ops`](skills/operate/solo-ops/SKILL.md)，每日自动轮换 · [往期归档](daily/archive/)
 <!-- daily-tip:end -->
 
 **为什么存在**：独立开发者一个人扮演产品、设计、开发、测试、运维、市场、客服全部角色。
