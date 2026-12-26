@@ -6,11 +6,11 @@
 ![skills](https://img.shields.io/badge/skills-21-blue) ![stages](https://img.shields.io/badge/stages-6-green) ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 
 <!-- daily-tip:start -->
-## ⭐ 今日一技（2026-12-25）
+## ⭐ 今日一技（2026-12-26）
 
-> 告警必须可行动：每条告警对应一个动作，否则就是狼来了；通知渠道统一到手机可达的一处。
+> 付费墙放在「规模化/合规/省心」处，永远不放核心价值处——核心收费 = 开源承诺破产。
 
-—— 出自 [`solo-ops`](skills/operate/solo-ops/SKILL.md)，每日自动轮换 · [往期归档](daily/archive/)
+—— 出自 [`open-core-strategy`](skills/strategy/open-core-strategy/SKILL.md)，每日自动轮换 · [往期归档](daily/archive/)
 <!-- daily-tip:end -->
 
 **为什么存在**：独立开发者一个人扮演产品、设计、开发、测试、运维、市场、客服全部角色。
