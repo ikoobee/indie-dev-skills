@@ -6,11 +6,11 @@
 ![skills](https://img.shields.io/badge/skills-21-blue) ![stages](https://img.shields.io/badge/stages-6-green) ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 
 <!-- daily-tip:start -->
-## ⭐ 今日一技（2026-12-26）
+## ⭐ 今日一技（2026-12-27）
 
-> 付费墙放在「规模化/合规/省心」处，永远不放核心价值处——核心收费 = 开源承诺破产。
+> 用「只有一个周末（16 小时）必须交付」逼出真正的 MVP 内核：1 个核心流程 + 最简输入输出 + 手动兜底。
 
-—— 出自 [`open-core-strategy`](skills/strategy/open-core-strategy/SKILL.md)，每日自动轮换 · [往期归档](daily/archive/)
+—— 出自 [`scope-cutter`](skills/core/scope-cutter/SKILL.md)，每日自动轮换 · [往期归档](daily/archive/)
 <!-- daily-tip:end -->
 
 **为什么存在**：独立开发者一个人扮演产品、设计、开发、测试、运维、市场、客服全部角色。
