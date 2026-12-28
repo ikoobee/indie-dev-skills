@@ -6,11 +6,11 @@
 ![skills](https://img.shields.io/badge/skills-21-blue) ![stages](https://img.shields.io/badge/stages-6-green) ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 
 <!-- daily-tip:start -->
-## ⭐ 今日一技（2026-12-27）
+## ⭐ 今日一技（2026-12-28）
 
-> 用「只有一个周末（16 小时）必须交付」逼出真正的 MVP 内核：1 个核心流程 + 最简输入输出 + 手动兜底。
+> Green 阶段只写让当前测试通过的最少代码，哪怕很丑；禁止顺手实现下一个功能、禁止引入当前测试不需要的抽象。
 
-—— 出自 [`scope-cutter`](skills/core/scope-cutter/SKILL.md)，每日自动轮换 · [往期归档](daily/archive/)
+—— 出自 [`tdd-workflow`](skills/core/tdd-workflow/SKILL.md)，每日自动轮换 · [往期归档](daily/archive/)
 <!-- daily-tip:end -->
 
 **为什么存在**：独立开发者一个人扮演产品、设计、开发、测试、运维、市场、客服全部角色。
