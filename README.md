@@ -6,11 +6,11 @@
 ![skills](https://img.shields.io/badge/skills-21-blue) ![stages](https://img.shields.io/badge/stages-6-green) ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 
 <!-- daily-tip:start -->
-## ⭐ 今日一技（2026-12-28）
+## ⭐ 今日一技（2026-12-29）
 
-> Green 阶段只写让当前测试通过的最少代码，哪怕很丑；禁止顺手实现下一个功能、禁止引入当前测试不需要的抽象。
+> 会话开始检测到 HANDOFF.md 就读取并 3 句话汇报：在哪/卡在哪/建议先做什么——不重新探索项目。
 
-—— 出自 [`tdd-workflow`](skills/core/tdd-workflow/SKILL.md)，每日自动轮换 · [往期归档](daily/archive/)
+—— 出自 [`session-handoff`](skills/core/session-handoff/SKILL.md)，每日自动轮换 · [往期归档](daily/archive/)
 <!-- daily-tip:end -->
 
 **为什么存在**：独立开发者一个人扮演产品、设计、开发、测试、运维、市场、客服全部角色。
