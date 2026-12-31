@@ -6,11 +6,11 @@
 ![skills](https://img.shields.io/badge/skills-21-blue) ![stages](https://img.shields.io/badge/stages-6-green) ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 
 <!-- daily-tip:start -->
-## ⭐ 今日一技（2026-12-30）
+## ⭐ 今日一技（2026-12-31）
 
-> 验证要在 1-2 周内走完，超过两周的「验证」往往变成了拖延；拿到一个够硬的信号就动手。
+> 字号用模数比例（约 1.25）生成一组关系，不是四个任意数字；间距一律 4 的倍数。
 
-—— 出自 [`idea-validation`](skills/core/idea-validation/SKILL.md)，每日自动轮换 · [往期归档](daily/archive/)
+—— 出自 [`ui-ux-design`](skills/design/ui-ux-design/SKILL.md)，每日自动轮换 · [往期归档](daily/archive/)
 <!-- daily-tip:end -->
 
 **为什么存在**：独立开发者一个人扮演产品、设计、开发、测试、运维、市场、客服全部角色。
