@@ -6,11 +6,11 @@
 ![skills](https://img.shields.io/badge/skills-21-blue) ![stages](https://img.shields.io/badge/stages-6-green) ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 
 <!-- daily-tip:start -->
-## ⭐ 今日一技（2027-01-01）
+## ⭐ 今日一技（2027-01-02）
 
-> 高档的存在是价格锚——让主推档显得划算，哪怕没人买；SSO/审计/优先支持放高档。
+> 假数据真交互：数据写死在 JS 对象里，但点击、切换、跳转必须真实可操作——用户点不动的原型不如截图。
 
-—— 出自 [`pricing-design`](skills/design/pricing-design/SKILL.md)，每日自动轮换 · [往期归档](daily/archive/)
+—— 出自 [`proto-mock`](skills/design/proto-mock/SKILL.md)，每日自动轮换 · [往期归档](daily/archive/)
 <!-- daily-tip:end -->
 
 **为什么存在**：独立开发者一个人扮演产品、设计、开发、测试、运维、市场、客服全部角色。
